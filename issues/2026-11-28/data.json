@@ -8,7 +8,7 @@
   "detail": "3,699 miles · £6,490"
  },
  "cover_img": "2023-r-silver-cubo-moto-limited-huddersfield-df23gxz-1",
- "bike_count": 452,
+ "bike_count": 453,
  "new_bikes": [
   {
    "slug": "2021-r-silver-appleyard-motorcycles-keighley-1805431445",
@@ -19,6 +19,11 @@
    "slug": "2022-r-matt-black-preston-motorcycles-preston-202611278295862",
    "title": "2022 R - Matt Black",
    "price": "£6,495"
+  },
+  {
+   "slug": "2024-rs-red-lings-triumph-essex-great-dunmow-d2ff1c1c-6fa",
+   "title": "2024 RS - Red",
+   "price": "£8,999"
   }
  ],
  "price_drops": [
@@ -33,6 +38,12 @@
    "title": "2023 R - Silver",
    "old": 6595,
    "new": 6295
+  },
+  {
+   "slug": "2018-s-red-destination-triumph-dorset-christchurch-9cc7af32-d18",
+   "title": "2018 S - Red",
+   "old": 4495,
+   "new": 4000
   }
  ],
  "newly_sold": [
@@ -574,7 +585,7 @@
    "slug": "2018-s-red-destination-triumph-dorset-christchurch-9cc7af32-d18",
    "title": "2018 S - Red",
    "location": "Destination Triumph Dorset, Christchurch",
-   "price": "£4,495",
+   "price": "£4,000",
    "status": "live",
    "live_page": "bikes/2018-s-red-destination-triumph-dorset-christchurch-9cc7af32-d18.html"
   },
@@ -2609,6 +2620,14 @@
    "price": "£8,994",
    "status": "live",
    "live_page": "bikes/2024-rs-red-fowlers-of-bristol-bristol-202611117812882.html"
+  },
+  {
+   "slug": "2024-rs-red-lings-triumph-essex-great-dunmow-d2ff1c1c-6fa",
+   "title": "2024 RS - Red",
+   "location": "Lings Triumph Essex, Great Dunmow",
+   "price": "£8,999",
+   "status": "live",
+   "live_page": "bikes/2024-rs-red-lings-triumph-essex-great-dunmow-d2ff1c1c-6fa.html"
   },
   {
    "slug": "2024-rs-red-newport-hw24lvy",
