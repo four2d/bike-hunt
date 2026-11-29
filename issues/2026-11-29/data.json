@@ -12,6 +12,12 @@
  "new_bikes": [],
  "price_drops": [
   {
+   "slug": "2026-rs-black-lings-triumph-essex-great-dunmow-ea75bwv",
+   "title": "2026 RS - Black",
+   "old": 9699,
+   "new": 9499
+  },
+  {
    "slug": "2024-r-silver-lings-triumph-essex-great-dunmow-ek74dyt",
    "title": "2024 R - Silver",
    "old": 7745,
@@ -3205,7 +3211,7 @@
    "slug": "2026-rs-black-lings-triumph-essex-great-dunmow-ea75bwv",
    "title": "2026 RS - Black",
    "location": "Lings Triumph Essex, Great Dunmow",
-   "price": "£9,699",
+   "price": "£9,499",
    "status": "live",
    "live_page": "bikes/2026-rs-black-lings-triumph-essex-great-dunmow-ea75bwv.html"
   },
