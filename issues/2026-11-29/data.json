@@ -8,8 +8,24 @@
   "detail": "3,237 miles · £7,750"
  },
  "cover_img": "2024-rs-yellow-ams-motorcycles-tewkesbury-202609226267411-1",
- "bike_count": 453,
- "new_bikes": [],
+ "bike_count": 456,
+ "new_bikes": [
+  {
+   "slug": "2024-r-white-private-seller-banbury-202611288307312",
+   "title": "2024 R - White",
+   "price": "£6,999"
+  },
+  {
+   "slug": "2025-rs-cosmic-yellow-youles-manchester-triumph-202611288305622",
+   "title": "2025 RS - Cosmic Yellow",
+   "price": "£9,399"
+  },
+  {
+   "slug": "2025-rs-black-two-wheel-centre-mansfield-202611288308190",
+   "title": "2025 RS - Black",
+   "price": "£9,495"
+  }
+ ],
  "price_drops": [
   {
    "slug": "2026-rs-black-lings-triumph-essex-great-dunmow-ea75bwv",
@@ -22,14 +38,21 @@
    "title": "2024 R - Silver",
    "old": 7745,
    "new": 7495
-  }
- ],
- "newly_sold": [
+  },
   {
-   "slug": "2017-rs-black-newent-gloucestershire-1801107724",
-   "title": "2017 RS - Black"
+   "slug": "2020-r-silver-bikers-nottingham-202607084017932",
+   "title": "2020 R - Silver",
+   "old": 6599,
+   "new": 6299
+  },
+  {
+   "slug": "2023-moto2-edition-yellow-dmc-birmingham-202608195246858",
+   "title": "2023 Moto2 Edition - Yellow",
+   "old": 11495,
+   "new": 11249
   }
  ],
+ "newly_sold": [],
  "bikes": [
   {
    "slug": "2017-r-black-ap-motorcycles-farnborough-202610056674152",
@@ -939,7 +962,7 @@
    "slug": "2020-r-silver-bikers-nottingham-202607084017932",
    "title": "2020 R - Silver",
    "location": "Bikers Nottingham",
-   "price": "£6,599",
+   "price": "£6,299",
    "status": "live",
    "live_page": "bikes/2020-r-silver-bikers-nottingham-202607084017932.html"
   },
@@ -1651,7 +1674,7 @@
    "slug": "2023-moto2-edition-yellow-dmc-birmingham-202608195246858",
    "title": "2023 Moto2 Edition - Yellow",
    "location": "DMC BIRMINGHAM",
-   "price": "£11,495",
+   "price": "£11,249",
    "status": "live",
    "live_page": "bikes/2023-moto2-edition-yellow-dmc-birmingham-202608195246858.html"
   },
@@ -2496,6 +2519,14 @@
    "live_page": "bikes/2024-r-white-private-seller-aberdeen-202611077707462.html"
   },
   {
+   "slug": "2024-r-white-private-seller-banbury-202611288307312",
+   "title": "2024 R - White",
+   "location": "Private seller, Banbury",
+   "price": "£6,999",
+   "status": "live",
+   "live_page": "bikes/2024-r-white-private-seller-banbury-202611288307312.html"
+  },
+  {
    "slug": "2024-r-white-shirlaws-limited-aberdeen-256c1480-078",
    "title": "2024 R - White",
    "location": "Shirlaws Limited, Aberdeen",
@@ -2976,6 +3007,14 @@
    "live_page": "bikes/2025-rs-black-teasdale-motorcycles-thirsk-202610237265767.html"
   },
   {
+   "slug": "2025-rs-black-two-wheel-centre-mansfield-202611288308190",
+   "title": "2025 RS - Black",
+   "location": "Two Wheel Centre, Mansfield",
+   "price": "£9,495",
+   "status": "live",
+   "live_page": "bikes/2025-rs-black-two-wheel-centre-mansfield-202611288308190.html"
+  },
+  {
    "slug": "2025-rs-cherry-red-wheels-peterborough-202610157029034",
    "title": "2025 RS - Cherry Red",
    "location": "Wheels, Peterborough",
@@ -2998,6 +3037,14 @@
    "price": "SOLD",
    "status": "sold",
    "live_page": "bikes/2025-rs-cosmic-yellow-total-triumph-taunton.html"
+  },
+  {
+   "slug": "2025-rs-cosmic-yellow-youles-manchester-triumph-202611288305622",
+   "title": "2025 RS - Cosmic Yellow",
+   "location": "Youles Manchester Triumph",
+   "price": "£9,399",
+   "status": "live",
+   "live_page": "bikes/2025-rs-cosmic-yellow-youles-manchester-triumph-202611288305622.html"
   },
   {
    "slug": "2025-rs-red-lloyd-honda-carlisle-carlisle-202610096851205",
