@@ -8,14 +8,31 @@
   "detail": "8,700 miles · £6,488"
  },
  "cover_img": "2020-rs-ringwood-1",
- "bike_count": 456,
- "new_bikes": [],
+ "bike_count": 458,
+ "new_bikes": [
+  {
+   "slug": "2023-rs-silver-private-seller-rayleigh-202611308342029",
+   "title": "2023 RS - Silver",
+   "price": "£8,250"
+  },
+  {
+   "slug": "2023-rs-red-cmc-motorcycles-chesterfield-c2794868-a92",
+   "title": "2023 RS - Red",
+   "price": "£8,999"
+  }
+ ],
  "price_drops": [
   {
    "slug": "2023-moto2-edition-wimborne",
    "title": "2023 Moto2 Edition",
    "old": 11995,
    "new": 11795
+  },
+  {
+   "slug": "2023-r-silver-bikers-nottingham-hj23xyr",
+   "title": "2023 R - Silver",
+   "old": 7399,
+   "new": 7099
   }
  ],
  "newly_sold": [],
@@ -1752,7 +1769,7 @@
    "slug": "2023-r-silver-bikers-nottingham-hj23xyr",
    "title": "2023 R - Silver",
    "location": "Bikers Nottingham",
-   "price": "£7,399",
+   "price": "£7,099",
    "status": "live",
    "live_page": "bikes/2023-r-silver-bikers-nottingham-hj23xyr.html"
   },
@@ -2085,6 +2102,14 @@
    "live_page": "bikes/2023-rs-red-carl-rosner-ltd-croydon-202610217190073.html"
   },
   {
+   "slug": "2023-rs-red-cmc-motorcycles-chesterfield-c2794868-a92",
+   "title": "2023 RS - Red",
+   "location": "CMC Motorcycles, Chesterfield",
+   "price": "£8,999",
+   "status": "live",
+   "live_page": "bikes/2023-rs-red-cmc-motorcycles-chesterfield-c2794868-a92.html"
+  },
+  {
    "slug": "2023-rs-red-derby-derbyshire-1802678190",
    "title": "2023 RS - Red",
    "location": "Derby, Derbyshire",
@@ -2235,6 +2260,14 @@
    "price": "£8,299",
    "status": "live",
    "live_page": "bikes/2023-rs-silver-private-seller-penrith-202610036644149.html"
+  },
+  {
+   "slug": "2023-rs-silver-private-seller-rayleigh-202611308342029",
+   "title": "2023 RS - Silver",
+   "location": "Private seller, Rayleigh",
+   "price": "£8,250",
+   "status": "live",
+   "live_page": "bikes/2023-rs-silver-private-seller-rayleigh-202611308342029.html"
   },
   {
    "slug": "2023-rs-silver-tom-oliver-motorcycles-halstead-1805375013",
