@@ -8,7 +8,7 @@
   "detail": "8,700 miles · £6,488"
  },
  "cover_img": "2020-rs-ringwood-1",
- "bike_count": 458,
+ "bike_count": 460,
  "new_bikes": [
   {
    "slug": "2023-rs-silver-private-seller-rayleigh-202611308342029",
@@ -19,6 +19,16 @@
    "slug": "2023-rs-red-cmc-motorcycles-chesterfield-c2794868-a92",
    "title": "2023 RS - Red",
    "price": "£8,999"
+  },
+  {
+   "slug": "2024-rs-cosmic-yellow-motolink-south-wales-ltd-ponty-202611308350482",
+   "title": "2024 RS - Cosmic Yellow",
+   "price": "£7,995"
+  },
+  {
+   "slug": "2024-rs-black-apex-motorcycles-limited-york-202611308348513",
+   "title": "2024 RS - Black",
+   "price": "£8,995"
   }
  ],
  "price_drops": [
@@ -33,9 +43,20 @@
    "title": "2023 R - Silver",
    "old": 7399,
    "new": 7099
+  },
+  {
+   "slug": "2024-rs-silver-vines-of-guildford-motorrad-202609186151621",
+   "title": "2024 RS - Silver",
+   "old": 7740,
+   "new": 7590
   }
  ],
- "newly_sold": [],
+ "newly_sold": [
+  {
+   "slug": "2017-rs-black-newent-gloucestershire-1801107724",
+   "title": "2017 RS - Black"
+  }
+ ],
  "bikes": [
   {
    "slug": "2017-r-black-ap-motorcycles-farnborough-202610056674152",
@@ -129,8 +150,8 @@
    "slug": "2017-rs-black-newent-gloucestershire-1801107724",
    "title": "2017 RS - Black",
    "location": "Newent, Gloucestershire",
-   "price": "£5,990",
-   "status": "live",
+   "price": "SOLD",
+   "status": "sold",
    "live_page": "bikes/2017-rs-black-newent-gloucestershire-1801107724.html"
   },
   {
@@ -2542,6 +2563,14 @@
    "live_page": "bikes/2024-r-white-webbs-of-lincoln-202607013792594.html"
   },
   {
+   "slug": "2024-rs-black-apex-motorcycles-limited-york-202611308348513",
+   "title": "2024 RS - Black",
+   "location": "Apex Motorcycles Limited, York",
+   "price": "£8,995",
+   "status": "live",
+   "live_page": "bikes/2024-rs-black-apex-motorcycles-limited-york-202611308348513.html"
+  },
+  {
    "slug": "2024-rs-black-headcorn-kent-1800559258",
    "title": "2024 RS - Black",
    "location": "Headcorn, Kent",
@@ -2596,6 +2625,14 @@
    "price": "SOLD",
    "status": "sold",
    "live_page": "bikes/2024-rs-cosmic-yellow-lings-triumph-essex-great-dunm-lings10965.html"
+  },
+  {
+   "slug": "2024-rs-cosmic-yellow-motolink-south-wales-ltd-ponty-202611308350482",
+   "title": "2024 RS - Cosmic Yellow",
+   "location": "MOTOLINK SOUTH WALES LTD, Pontypool",
+   "price": "£7,995",
+   "status": "live",
+   "live_page": "bikes/2024-rs-cosmic-yellow-motolink-south-wales-ltd-ponty-202611308350482.html"
   },
   {
    "slug": "2024-rs-ebay-collection-only",
@@ -2745,7 +2782,7 @@
    "slug": "2024-rs-silver-vines-of-guildford-motorrad-202609186151621",
    "title": "2024 RS - Silver",
    "location": "Vines of Guildford Motorrad",
-   "price": "£7,740",
+   "price": "£7,590",
    "status": "live",
    "live_page": "bikes/2024-rs-silver-vines-of-guildford-motorrad-202609186151621.html"
   },
