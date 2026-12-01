@@ -8,16 +8,26 @@
   "detail": "7,168 miles · £10,495 · was £10,999"
  },
  "cover_img": "2023-moto2-blade-triumph-stratford-1",
- "bike_count": 461,
+ "bike_count": 462,
  "new_bikes": [
   {
    "slug": "2023-r-white-pure-triumph-wellingborough-451b1e40-892",
    "title": "2023 R - White",
    "price": "£7,000"
+  },
+  {
+   "slug": "2027-rs-grey-laguna-triumph-maidstone-aylesford-1805578840",
+   "title": "2027 RS - Grey",
+   "price": "£10,500"
   }
  ],
  "price_drops": [],
- "newly_sold": [],
+ "newly_sold": [
+  {
+   "slug": "2022-rs-grey-hull-east-yorkshire-1801690912",
+   "title": "2022 RS - Grey"
+  }
+ ],
  "bikes": [
   {
    "slug": "2017-r-black-ap-motorcycles-farnborough-202610056674152",
@@ -1495,8 +1505,8 @@
    "slug": "2022-rs-grey-hull-east-yorkshire-1801690912",
    "title": "2022 RS - Grey",
    "location": "Hull, East Yorkshire",
-   "price": "£7,999",
-   "status": "live",
+   "price": "SOLD",
+   "status": "sold",
    "live_page": "bikes/2022-rs-grey-hull-east-yorkshire-1801690912.html"
   },
   {
@@ -3706,6 +3716,14 @@
    "price": "SOLD",
    "status": "sold",
    "live_page": "bikes/2026-rx-triumph-world-chesterfield.html"
+  },
+  {
+   "slug": "2027-rs-grey-laguna-triumph-maidstone-aylesford-1805578840",
+   "title": "2027 RS - Grey",
+   "location": "Laguna Triumph Maidstone, Aylesford",
+   "price": "£10,500",
+   "status": "live",
+   "live_page": "bikes/2027-rs-grey-laguna-triumph-maidstone-aylesford-1805578840.html"
   }
  ]
 }
