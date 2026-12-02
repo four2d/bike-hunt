@@ -36,7 +36,20 @@
    "price": "£8,950"
   }
  ],
- "price_drops": [],
+ "price_drops": [
+  {
+   "slug": "2023-r-white-wheels-motorcycles-peterborough-fx23xhg",
+   "title": "2023 R - White",
+   "old": 6695,
+   "new": 6595
+  },
+  {
+   "slug": "2021-r-black-preston-motorcycles-202605132375715",
+   "title": "2021 R - Black",
+   "old": 6795,
+   "new": 6495
+  }
+ ],
  "newly_sold": [
   {
    "slug": "2019-rs-black-swansea-1803569993",
@@ -1228,7 +1241,7 @@
    "slug": "2021-r-black-preston-motorcycles-202605132375715",
    "title": "2021 R - Black",
    "location": "Preston Motorcycles",
-   "price": "£6,795",
+   "price": "£6,495",
    "status": "live",
    "live_page": "bikes/2021-r-black-preston-motorcycles-202605132375715.html"
   },
@@ -2044,7 +2057,7 @@
    "slug": "2023-r-white-wheels-motorcycles-peterborough-fx23xhg",
    "title": "2023 R - White",
    "location": "Wheels Motorcycles - Peterborough",
-   "price": "£6,695",
+   "price": "£6,595",
    "status": "live",
    "live_page": "bikes/2023-r-white-wheels-motorcycles-peterborough-fx23xhg.html"
   },
