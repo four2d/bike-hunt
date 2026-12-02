@@ -8,7 +8,7 @@
   "detail": "2,964 miles · £5,495"
  },
  "cover_img": "2019-rs-black-tinklers-motor-cycles-limited-norwich-202611228129240-1",
- "bike_count": 467,
+ "bike_count": 468,
  "new_bikes": [
   {
    "slug": "2018-r-white-motobox-uk-tunbridge-wells-202611278281519",
@@ -34,6 +34,11 @@
    "slug": "2025-rs-red-private-seller-cobham-202612018384139",
    "title": "2025 RS - Red",
    "price": "£8,950"
+  },
+  {
+   "slug": "2024-rs-silver-ice-staffordshire-triumph-stoke-on-tr-1805611303",
+   "title": "2024 RS - Silver Ice",
+   "price": "£8,495"
   }
  ],
  "price_drops": [
@@ -58,6 +63,14 @@
   {
    "slug": "2017-rs-silver-peterborough-cambridgeshire-1803054759",
    "title": "2017 RS - Silver"
+  },
+  {
+   "slug": "2024-rs-yellow-ams-motorcycles-tewkesbury-202609226267411",
+   "title": "2024 RS - Yellow"
+  },
+  {
+   "slug": "2023-rs-cosmic-yellow-private-seller-sudbury-202611188017246",
+   "title": "2023 RS - Cosmic Yellow"
   }
  ],
  "bikes": [
@@ -2089,8 +2102,8 @@
    "slug": "2023-rs-cosmic-yellow-private-seller-sudbury-202611188017246",
    "title": "2023 RS - Cosmic Yellow",
    "location": "Private seller, Sudbury",
-   "price": "£6,475",
-   "status": "live",
+   "price": "SOLD",
+   "status": "sold",
    "live_page": "bikes/2023-rs-cosmic-yellow-private-seller-sudbury-202611188017246.html"
   },
   {
@@ -2790,6 +2803,14 @@
    "live_page": "bikes/2024-rs-silver-crescent-motorcycle-co-ltd-bournemout-202609085843947.html"
   },
   {
+   "slug": "2024-rs-silver-ice-staffordshire-triumph-stoke-on-tr-1805611303",
+   "title": "2024 RS - Silver Ice",
+   "location": "Staffordshire Triumph, Stoke-on-Trent",
+   "price": "£8,495",
+   "status": "live",
+   "live_page": "bikes/2024-rs-silver-ice-staffordshire-triumph-stoke-on-tr-1805611303.html"
+  },
+  {
    "slug": "2024-rs-silver-lings-suffolk-triumph-ipswich-202608155128327",
    "title": "2024 RS - Silver",
    "location": "Lings Suffolk Triumph, Ipswich",
@@ -2841,8 +2862,8 @@
    "slug": "2024-rs-yellow-ams-motorcycles-tewkesbury-202609226267411",
    "title": "2024 RS - Yellow",
    "location": "Ams Motorcycles, Tewkesbury",
-   "price": "£7,750",
-   "status": "live",
+   "price": "SOLD",
+   "status": "sold",
    "live_page": "bikes/2024-rs-yellow-ams-motorcycles-tewkesbury-202609226267411.html"
   },
   {
