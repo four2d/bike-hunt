@@ -3,17 +3,27 @@
  "issue": 40,
  "source": "build",
  "top_pick": {
-  "slug": "2026-rx-silver-youles-manchester-triumph-manchester-202610217192594",
-  "name": "2026 765 RX, Youles Manchester",
-  "detail": "1,509 miles · £10,299"
+  "slug": "2023-rs-yellow-shorrock-preston",
+  "name": "Cosmic Yellow RS",
+  "detail": "1,421 miles · £8,495"
  },
- "cover_img": "2026-rx-silver-youles-manchester-triumph-manchester-202610217192594-1",
- "bike_count": 469,
+ "cover_img": "2023-rs-yellow-shorrock-preston-1",
+ "bike_count": 471,
  "new_bikes": [
   {
    "slug": "2026-rs-cosmic-yellow-shirlaws-limited-aberdeen-db1cc22d-3fa",
    "title": "2026 RS - Cosmic Yellow",
    "price": "£10,495"
+  },
+  {
+   "slug": "2024-rs-cosmic-yellow-jordan-bikes-ltd-gildersome-202612038434183",
+   "title": "2024 RS - Cosmic Yellow",
+   "price": "£8,990"
+  },
+  {
+   "slug": "2021-rs-silver-teasdale-motorcycles-thirsk-202612038451545",
+   "title": "2021 RS - Silver",
+   "price": "£7,495"
   }
  ],
  "price_drops": [
@@ -1385,6 +1395,14 @@
    "live_page": "bikes/2021-rs-silver-shipley-west-yorkshire-1803273359.html"
   },
   {
+   "slug": "2021-rs-silver-teasdale-motorcycles-thirsk-202612038451545",
+   "title": "2021 RS - Silver",
+   "location": "Teasdale Motorcycles, Thirsk",
+   "price": "£7,495",
+   "status": "live",
+   "live_page": "bikes/2021-rs-silver-teasdale-motorcycles-thirsk-202612038451545.html"
+  },
+  {
    "slug": "2021-rs-silver-worcester-worcestershire-1804179287",
    "title": "2021 RS - Silver",
    "location": "Worcester, Worcestershire",
@@ -2631,6 +2649,14 @@
    "price": "£8,695",
    "status": "live",
    "live_page": "bikes/2024-rs-cosmic-yellow-j-s-gedge-st-leonards-on-sea-336214.html"
+  },
+  {
+   "slug": "2024-rs-cosmic-yellow-jordan-bikes-ltd-gildersome-202612038434183",
+   "title": "2024 RS - Cosmic Yellow",
+   "location": "Jordan Bikes Ltd, Gildersome",
+   "price": "£8,990",
+   "status": "live",
+   "live_page": "bikes/2024-rs-cosmic-yellow-jordan-bikes-ltd-gildersome-202612038434183.html"
   },
   {
    "slug": "2024-rs-cosmic-yellow-lings-triumph-essex-great-dunm-lings10965",
