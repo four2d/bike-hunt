@@ -8,9 +8,40 @@
   "detail": "165 miles · £8,000"
  },
  "cover_img": "2025-r-white-private-seller-nantwich-202610207177070-1",
- "bike_count": 471,
- "new_bikes": [],
- "price_drops": [],
+ "bike_count": 472,
+ "new_bikes": [
+  {
+   "slug": "2019-s-red-kjm-superbike-ltd-wigan-202612048469563",
+   "title": "2019 S - Red",
+   "price": "£5,395"
+  }
+ ],
+ "price_drops": [
+  {
+   "slug": "2023-r-silver-big-moto-west-midlands-dudley-wf23ojw",
+   "title": "2023 R - Silver",
+   "old": 6589,
+   "new": 6489
+  },
+  {
+   "slug": "2024-r-white-blade-triumph-stratford-stratford-upon-202606203478787",
+   "title": "2024 R - White",
+   "old": 7489,
+   "new": 7349
+  },
+  {
+   "slug": "2025-r-black-west-coast-triumph-glasgow-202610016570515",
+   "title": "2025 R - Black",
+   "old": 8594,
+   "new": 8495
+  },
+  {
+   "slug": "2019-rs-grey-bigmoto-west-midlands-dudley-202607174262348",
+   "title": "2019 RS - Grey",
+   "old": 5789,
+   "new": 5589
+  }
+ ],
  "newly_sold": [],
  "bikes": [
   {
@@ -721,7 +752,7 @@
    "slug": "2019-rs-grey-bigmoto-west-midlands-dudley-202607174262348",
    "title": "2019 RS - Grey",
    "location": "Bigmoto West Midlands, Dudley",
-   "price": "£5,789",
+   "price": "£5,589",
    "status": "live",
    "live_page": "bikes/2019-rs-grey-bigmoto-west-midlands-dudley-202607174262348.html"
   },
@@ -852,6 +883,14 @@
    "price": "£4,999",
    "status": "live",
    "live_page": "bikes/2019-s-red-break-away-motorcycles-tunbridge-wells-202509306756583.html"
+  },
+  {
+   "slug": "2019-s-red-kjm-superbike-ltd-wigan-202612048469563",
+   "title": "2019 S - Red",
+   "location": "Kjm Superbike Ltd, Wigan",
+   "price": "£5,395",
+   "status": "live",
+   "live_page": "bikes/2019-s-red-kjm-superbike-ltd-wigan-202612048469563.html"
   },
   {
    "slug": "2020-765-black-private-seller-batley-202611077707863",
@@ -1777,7 +1816,7 @@
    "slug": "2023-r-silver-big-moto-west-midlands-dudley-wf23ojw",
    "title": "2023 R - Silver",
    "location": "Big Moto West Midlands, Dudley",
-   "price": "£6,589",
+   "price": "£6,489",
    "status": "live",
    "live_page": "bikes/2023-r-silver-big-moto-west-midlands-dudley-wf23ojw.html"
   },
@@ -2497,7 +2536,7 @@
    "slug": "2024-r-white-blade-triumph-stratford-stratford-upon-202606203478787",
    "title": "2024 R - White",
    "location": "Blade Triumph Stratford, Stratford-upon-avon",
-   "price": "£7,489",
+   "price": "£7,349",
    "status": "live",
    "live_page": "bikes/2024-r-white-blade-triumph-stratford-stratford-upon-202606203478787.html"
   },
@@ -2945,7 +2984,7 @@
    "slug": "2025-r-black-west-coast-triumph-glasgow-202610016570515",
    "title": "2025 R - Black",
    "location": "West Coast Triumph Glasgow",
-   "price": "£8,594",
+   "price": "£8,495",
    "status": "live",
    "live_page": "bikes/2025-r-black-west-coast-triumph-glasgow-202610016570515.html"
   },
