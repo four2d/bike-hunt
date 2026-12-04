@@ -8,12 +8,17 @@
   "detail": "165 miles · £8,000"
  },
  "cover_img": "2025-r-white-private-seller-nantwich-202610207177070-1",
- "bike_count": 472,
+ "bike_count": 473,
  "new_bikes": [
   {
    "slug": "2019-s-red-kjm-superbike-ltd-wigan-202612048469563",
    "title": "2019 S - Red",
    "price": "£5,395"
+  },
+  {
+   "slug": "2019-s-black-bigmoto-cheshire-macclesfield-202612048478892",
+   "title": "2019 S - Black",
+   "price": "£5,289"
   }
  ],
  "price_drops": [
@@ -22,6 +27,24 @@
    "title": "2023 R - Silver",
    "old": 6589,
    "new": 6489
+  },
+  {
+   "slug": "2018-r-black-ian-bell-motorcycles-ltd-bedlington-nd18uje",
+   "title": "2018 R - Black",
+   "old": 7000,
+   "new": 4850
+  },
+  {
+   "slug": "2021-r-black-big-moto-cheshire-macclesfield-sa21xym",
+   "title": "2021 R - Black",
+   "old": 6589,
+   "new": 6389
+  },
+  {
+   "slug": "2023-rs-red-ipswich-suffolk-1515079002",
+   "title": "2023 RS - Red",
+   "old": 8600,
+   "new": 8250
   },
   {
    "slug": "2024-r-white-blade-triumph-stratford-stratford-upon-202606203478787",
@@ -40,6 +63,12 @@
    "title": "2019 RS - Grey",
    "old": 5789,
    "new": 5589
+  },
+  {
+   "slug": "2026-rs-granite-triumph-east-london-romford-202611218110671",
+   "title": "2026 RS - Granite",
+   "old": 9848,
+   "new": 9495
   }
  ],
  "newly_sold": [],
@@ -320,7 +349,7 @@
    "slug": "2018-r-black-ian-bell-motorcycles-ltd-bedlington-nd18uje",
    "title": "2018 R - Black",
    "location": "Ian Bell Motorcycles Ltd, Bedlington",
-   "price": "£7,000",
+   "price": "£4,850",
    "status": "live",
    "live_page": "bikes/2018-r-black-ian-bell-motorcycles-ltd-bedlington-nd18uje.html"
   },
@@ -869,6 +898,14 @@
    "live_page": "bikes/2019-rs-white-shipley-west-yorkshire-1804182904.html"
   },
   {
+   "slug": "2019-s-black-bigmoto-cheshire-macclesfield-202612048478892",
+   "title": "2019 S - Black",
+   "location": "Bigmoto Cheshire, Macclesfield",
+   "price": "£5,289",
+   "status": "live",
+   "live_page": "bikes/2019-s-black-bigmoto-cheshire-macclesfield-202612048478892.html"
+  },
+  {
    "slug": "2019-s-black-cmc-motorcycles-chesterfield-b2415e83-aa3",
    "title": "2019 S - Black",
    "location": "CMC Motorcycles, Chesterfield",
@@ -1200,7 +1237,7 @@
    "slug": "2021-r-black-big-moto-cheshire-macclesfield-sa21xym",
    "title": "2021 R - Black",
    "location": "Big Moto Cheshire, Macclesfield",
-   "price": "£6,589",
+   "price": "£6,389",
    "status": "live",
    "live_page": "bikes/2021-r-black-big-moto-cheshire-macclesfield-sa21xym.html"
   },
@@ -2200,7 +2237,7 @@
    "slug": "2023-rs-red-ipswich-suffolk-1515079002",
    "title": "2023 RS - Red",
    "location": "Ipswich, Suffolk",
-   "price": "£8,600",
+   "price": "£8,250",
    "status": "live",
    "live_page": "bikes/2023-rs-red-ipswich-suffolk-1515079002.html"
   },
@@ -3456,7 +3493,7 @@
    "slug": "2026-rs-granite-triumph-east-london-romford-202611218110671",
    "title": "2026 RS - Granite",
    "location": "Triumph East London, Romford",
-   "price": "£9,848",
+   "price": "£9,495",
    "status": "live",
    "live_page": "bikes/2026-rs-granite-triumph-east-london-romford-202611218110671.html"
   },
