@@ -8,20 +8,37 @@
   "detail": "6,048 miles · £6,295"
  },
  "cover_img": "2023-r-silver-bikespeeduk-ltd-livingston-202608285528486-1",
- "bike_count": 474,
+ "bike_count": 475,
  "new_bikes": [
   {
    "slug": "2025-rs-cosmic-yellow-lings-triumph-norfolk-thetford-53f7839d-20f",
    "title": "2025 RS - Cosmic Yellow",
    "price": "£9,595"
+  },
+  {
+   "slug": "2017-rs-silver-jordan-bikes-ltd-gildersome-202611238135855",
+   "title": "2017 RS - Silver",
+   "price": "£6,290"
   }
  ],
  "price_drops": [
+  {
+   "slug": "2023-r-silver-lings-triumph-essex-great-dunmow-ay23xuj",
+   "title": "2023 R - Silver",
+   "old": 7299,
+   "new": 7199
+  },
   {
    "slug": "2023-r-white-ipswich-suffolk-1514282566",
    "title": "2023 R - White",
    "old": 6900,
    "new": 6595
+  },
+  {
+   "slug": "2019-rs-grey-private-seller-perth-202610287413066",
+   "title": "2019 RS - Grey",
+   "old": 6795,
+   "new": 6495
   }
  ],
  "newly_sold": [],
@@ -209,6 +226,14 @@
    "price": "£6,190",
    "status": "live",
    "live_page": "bikes/2017-rs-silver-gibson-motorcycles-welwyn-garden-city-202611218105249.html"
+  },
+  {
+   "slug": "2017-rs-silver-jordan-bikes-ltd-gildersome-202611238135855",
+   "title": "2017 RS - Silver",
+   "location": "Jordan Bikes Ltd, Gildersome",
+   "price": "£6,290",
+   "status": "live",
+   "live_page": "bikes/2017-rs-silver-jordan-bikes-ltd-gildersome-202611238135855.html"
   },
   {
    "slug": "2017-rs-silver-peterborough-cambridgeshire-1803054759",
@@ -766,7 +791,7 @@
    "slug": "2019-rs-grey-private-seller-perth-202610287413066",
    "title": "2019 RS - Grey",
    "location": "Private seller, Perth",
-   "price": "£6,795",
+   "price": "£6,495",
    "status": "live",
    "live_page": "bikes/2019-rs-grey-private-seller-perth-202610287413066.html"
   },
@@ -1902,7 +1927,7 @@
    "slug": "2023-r-silver-lings-triumph-essex-great-dunmow-ay23xuj",
    "title": "2023 R - Silver",
    "location": "Lings Triumph Essex, Great Dunmow",
-   "price": "£7,299",
+   "price": "£7,199",
    "status": "live",
    "live_page": "bikes/2023-r-silver-lings-triumph-essex-great-dunmow-ay23xuj.html"
   },
