@@ -8,12 +8,17 @@
   "detail": "1,743 miles · £8,995"
  },
  "cover_img": "2023-rs-cosmic-yellow-ducati-bournemouth-wimborne-202611177991461-1",
- "bike_count": 476,
+ "bike_count": 477,
  "new_bikes": [
   {
    "slug": "2026-rs-granite-pure-triumph-woburn-milton-keynes-3f21f816-f87",
    "title": "2026 RS - Granite",
    "price": "£10,499"
+  },
+  {
+   "slug": "2019-s-red-cmc-motorcycles-south-wales-newport-4317287d-44b",
+   "title": "2019 S - Red",
+   "price": "£4,399"
   }
  ],
  "price_drops": [],
@@ -874,6 +879,14 @@
    "price": "£4,999",
    "status": "live",
    "live_page": "bikes/2019-s-red-break-away-motorcycles-tunbridge-wells-202509306756583.html"
+  },
+  {
+   "slug": "2019-s-red-cmc-motorcycles-south-wales-newport-4317287d-44b",
+   "title": "2019 S - Red",
+   "location": "CMC Motorcycles South Wales, Newport",
+   "price": "£4,399",
+   "status": "live",
+   "live_page": "bikes/2019-s-red-cmc-motorcycles-south-wales-newport-4317287d-44b.html"
   },
   {
    "slug": "2019-s-red-kjm-superbike-ltd-wigan-202612048469563",
