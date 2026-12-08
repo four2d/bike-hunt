@@ -8,7 +8,7 @@
   "detail": "7,168 miles · £10,495 · was £10,999"
  },
  "cover_img": "2023-moto2-blade-triumph-stratford-1",
- "bike_count": 479,
+ "bike_count": 480,
  "new_bikes": [
   {
    "slug": "2023-rs-red-chorley-motorcycles-202612078549962",
@@ -19,6 +19,11 @@
    "slug": "2023-rs-cosmic-yellow-lings-triumph-essex-great-dunm-lings11963",
    "title": "2023 RS - Cosmic Yellow",
    "price": "£8,699"
+  },
+  {
+   "slug": "2021-rs-silver-darren-soothill-motorcycles-poulton-l-202612088568216",
+   "title": "2021 RS - Silver",
+   "price": "£7,195"
   }
  ],
  "price_drops": [
@@ -1358,6 +1363,14 @@
    "price": "£7,499",
    "status": "live",
    "live_page": "bikes/2021-rs-silver-celtic-scooters-motorcycles-milford-h-202612018384953.html"
+  },
+  {
+   "slug": "2021-rs-silver-darren-soothill-motorcycles-poulton-l-202612088568216",
+   "title": "2021 RS - Silver",
+   "location": "Darren Soothill Motorcycles, Poulton-le-fylde",
+   "price": "£7,195",
+   "status": "live",
+   "live_page": "bikes/2021-rs-silver-darren-soothill-motorcycles-poulton-l-202612088568216.html"
   },
   {
    "slug": "2021-rs-silver-hull-east-yorkshire-1804326089",
