@@ -8,15 +8,26 @@
   "detail": "1,509 miles · £10,299"
  },
  "cover_img": "2026-rx-silver-youles-manchester-triumph-manchester-202610217192594-1",
- "bike_count": 481,
+ "bike_count": 482,
  "new_bikes": [
   {
    "slug": "2020-rs-white-macclesfield-cheshire-1805869763",
    "title": "2020 RS - White",
    "price": "£6,989"
+  },
+  {
+   "slug": "2023-moto2-edition-yellow-b-s-bikes-limited-t-a-staf-202612098601921",
+   "title": "2023 Moto2 Edition - Yellow",
+   "price": "£10,695"
   }
  ],
  "price_drops": [
+  {
+   "slug": "2024-rs-silver-vines-of-guildford-motorrad-202609186151621",
+   "title": "2024 RS - Silver",
+   "old": 7590,
+   "new": 7290
+  },
   {
    "slug": "2022-rs-silver-putney-london-1803823327",
    "title": "2022 RS - Silver",
@@ -1731,6 +1742,14 @@
    "live_page": "bikes/2023-moto2-edition-wimborne.html"
   },
   {
+   "slug": "2023-moto2-edition-yellow-b-s-bikes-limited-t-a-staf-202612098601921",
+   "title": "2023 Moto2 Edition - Yellow",
+   "location": "B S Bikes Limited T/A Staffordshire Triumph, Stoke On Trent",
+   "price": "£10,695",
+   "status": "live",
+   "live_page": "bikes/2023-moto2-edition-yellow-b-s-bikes-limited-t-a-staf-202612098601921.html"
+  },
+  {
    "slug": "2023-moto2-edition-yellow-dmc-birmingham-202608195246858",
    "title": "2023 Moto2 Edition - Yellow",
    "location": "DMC BIRMINGHAM",
@@ -2878,7 +2897,7 @@
    "slug": "2024-rs-silver-vines-of-guildford-motorrad-202609186151621",
    "title": "2024 RS - Silver",
    "location": "Vines of Guildford Motorrad",
-   "price": "£7,590",
+   "price": "£7,290",
    "status": "live",
    "live_page": "bikes/2024-rs-silver-vines-of-guildford-motorrad-202609186151621.html"
   },
