@@ -3,21 +3,31 @@
  "issue": 47,
  "source": "build",
  "top_pick": {
-  "slug": "2025-r-white-team-roberts-conisbrough-202606022922591",
-  "name": "2025 765 R, Conisbrough",
-  "detail": "3,497 miles · £7,495"
+  "slug": "2025-r-silver-edinburgh-sk25gyx",
+  "name": "2025 765 R, Edinburgh",
+  "detail": "1,656 miles · £7,995 · was £8,495"
  },
- "cover_img": "2025-r-white-team-roberts-conisbrough-202606022922591-1",
- "bike_count": 483,
+ "cover_img": "2025-r-silver-edinburgh-sk25gyx-1",
+ "bike_count": 484,
  "new_bikes": [
   {
    "slug": "2024-rs-red-macclesfield-cheshire-1805918729",
    "title": "2024 RS - Red",
    "price": "£8,489"
+  },
+  {
+   "slug": "2022-rs-silver-triumph-east-london-romford-202612108633274",
+   "title": "2022 RS - Silver",
+   "price": "£6,495"
   }
  ],
  "price_drops": [],
- "newly_sold": [],
+ "newly_sold": [
+  {
+   "slug": "2018-r-black-wigan-manchester-1803173665",
+   "title": "2018 R - Black"
+  }
+ ],
  "bikes": [
   {
    "slug": "2017-r-black-ap-motorcycles-farnborough-202610056674152",
@@ -327,8 +337,8 @@
    "slug": "2018-r-black-wigan-manchester-1803173665",
    "title": "2018 R - Black",
    "location": "Wigan, Manchester",
-   "price": "£5,249",
-   "status": "live",
+   "price": "SOLD",
+   "status": "sold",
    "live_page": "bikes/2018-r-black-wigan-manchester-1803173665.html"
   },
   {
@@ -1618,6 +1628,14 @@
    "price": "£6,000",
    "status": "live",
    "live_page": "bikes/2022-rs-silver-putney-london-1803823327.html"
+  },
+  {
+   "slug": "2022-rs-silver-triumph-east-london-romford-202612108633274",
+   "title": "2022 RS - Silver",
+   "location": "Triumph East London, Romford",
+   "price": "£6,495",
+   "status": "live",
+   "live_page": "bikes/2022-rs-silver-triumph-east-london-romford-202612108633274.html"
   },
   {
    "slug": "2022-rs-silver-triumph-newcastle-gateshead-202609306537521",
@@ -3062,7 +3080,7 @@
   {
    "slug": "2025-r-silver-edinburgh-sk25gyx",
    "title": "2025 R - Silver",
-   "location": "Edinburgh",
+   "location": "Edinburgh Triumph, Edinburgh",
    "price": "£7,995",
    "status": "live",
    "live_page": "bikes/2025-r-silver-edinburgh-sk25gyx.html"
