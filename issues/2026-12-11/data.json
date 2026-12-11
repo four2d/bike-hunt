@@ -8,15 +8,26 @@
   "detail": "3,699 miles · £6,490 · was £6,990"
  },
  "cover_img": "2023-r-silver-cubo-moto-limited-huddersfield-df23gxz-1",
- "bike_count": 485,
+ "bike_count": 486,
  "new_bikes": [
   {
    "slug": "2018-r-white-360-moto-bath-202612018380260",
    "title": "2018 R - White",
    "price": "£5,750"
+  },
+  {
+   "slug": "2021-rs-black-shipley-west-yorkshire-1805986214",
+   "title": "2021 RS - Black",
+   "price": "£7,795"
   }
  ],
  "price_drops": [
+  {
+   "slug": "2023-moto2-ashford",
+   "title": "2023 Moto2",
+   "old": 9995,
+   "new": 9500
+  },
   {
    "slug": "2024-r-silver-york-yx24wpw",
    "title": "2024 R - Silver",
@@ -40,6 +51,12 @@
    "title": "2020 RS - Silver",
    "old": 6499,
    "new": 5999
+  },
+  {
+   "slug": "2024-r-white-webbs-of-lincoln-202607013792594",
+   "title": "2024 R - White",
+   "old": 7499,
+   "new": 7299
   },
   {
    "slug": "2026-rs-silver-triumph-world-chesterfield-202604021243488",
@@ -528,7 +545,7 @@
    "slug": "2018-rs-black-private-seller-mansfield-202611067686428",
    "title": "2018 RS - Black",
    "location": "Private seller, Mansfield",
-   "price": "£5,695",
+   "price": "£5,995",
    "status": "live",
    "live_page": "bikes/2018-rs-black-private-seller-mansfield-202611067686428.html"
   },
@@ -568,7 +585,7 @@
    "slug": "2018-rs-silver-preston-motorcycles-202609246364948",
    "title": "2018 RS - Silver",
    "location": "Preston Motorcycles",
-   "price": "£6,795",
+   "price": "£6,799",
    "status": "live",
    "live_page": "bikes/2018-rs-silver-preston-motorcycles-202609246364948.html"
   },
@@ -1357,6 +1374,14 @@
    "live_page": "bikes/2021-rs-black-private-seller-bordon-202610146979710.html"
   },
   {
+   "slug": "2021-rs-black-shipley-west-yorkshire-1805986214",
+   "title": "2021 RS - Black",
+   "location": "Shipley, West Yorkshire",
+   "price": "£7,795",
+   "status": "live",
+   "live_page": "bikes/2021-rs-black-shipley-west-yorkshire-1805986214.html"
+  },
+  {
    "slug": "2021-rs-black-speed-superbike-centre-exeter-202610146975651",
    "title": "2021 RS - Black",
    "location": "Speed Superbike Centre, Exeter",
@@ -1720,7 +1745,7 @@
    "slug": "2023-moto2-ashford",
    "title": "2023 Moto2",
    "location": "Ashford",
-   "price": "£9,995",
+   "price": "£9,500",
    "status": "live",
    "live_page": "bikes/2023-moto2-ashford.html"
   },
@@ -2552,7 +2577,7 @@
    "slug": "2024-r-orange-preston-superbikes-yx74pgv",
    "title": "2024 R - Orange",
    "location": "Preston Superbikes",
-   "price": "£7,995",
+   "price": "£7,999",
    "status": "live",
    "live_page": "bikes/2024-r-orange-preston-superbikes-yx74pgv.html"
   },
@@ -2704,7 +2729,7 @@
    "slug": "2024-r-white-webbs-of-lincoln-202607013792594",
    "title": "2024 R - White",
    "location": "Webbs Of Lincoln",
-   "price": "£7,499",
+   "price": "£7,299",
    "status": "live",
    "live_page": "bikes/2024-r-white-webbs-of-lincoln-202607013792594.html"
   },
