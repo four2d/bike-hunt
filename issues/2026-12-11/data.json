@@ -8,8 +8,14 @@
   "detail": "3,699 miles · £6,490 · was £6,990"
  },
  "cover_img": "2023-r-silver-cubo-moto-limited-huddersfield-df23gxz-1",
- "bike_count": 484,
- "new_bikes": [],
+ "bike_count": 485,
+ "new_bikes": [
+  {
+   "slug": "2018-r-white-360-moto-bath-202612018380260",
+   "title": "2018 R - White",
+   "price": "£5,750"
+  }
+ ],
  "price_drops": [
   {
    "slug": "2024-r-silver-york-yx24wpw",
@@ -36,10 +42,28 @@
    "new": 5999
   },
   {
+   "slug": "2026-rs-silver-triumph-world-chesterfield-202604021243488",
+   "title": "2026 RS - Silver",
+   "old": 10199,
+   "new": 9995
+  },
+  {
    "slug": "2026-rs-red-milton-keynes-buckinghamshire-1804188469",
    "title": "2026 RS - Red",
    "old": 9900,
    "new": 9765
+  },
+  {
+   "slug": "2026-rs-silver-chesterfield-202609146015799",
+   "title": "2026 RS - Silver",
+   "old": 9749,
+   "new": 9295
+  },
+  {
+   "slug": "2019-rs-grey-revu-moto-ltd-basingstoke-202611248176887",
+   "title": "2019 RS - Grey",
+   "old": 5695,
+   "new": 5595
   }
  ],
  "newly_sold": [],
@@ -403,6 +427,14 @@
    "price": "SOLD",
    "status": "sold",
    "live_page": "bikes/2018-r-silver-private-seller-southampton-202610046654871.html"
+  },
+  {
+   "slug": "2018-r-white-360-moto-bath-202612018380260",
+   "title": "2018 R - White",
+   "location": "360 Moto, Bath",
+   "price": "£5,750",
+   "status": "live",
+   "live_page": "bikes/2018-r-white-360-moto-bath-202612018380260.html"
   },
   {
    "slug": "2018-r-white-billy-s-motorcycles-ltd-pulborough-202610066722633",
@@ -800,7 +832,7 @@
    "slug": "2019-rs-grey-revu-moto-ltd-basingstoke-202611248176887",
    "title": "2019 RS - Grey",
    "location": "Revu Moto Ltd, Basingstoke",
-   "price": "£5,695",
+   "price": "£5,595",
    "status": "live",
    "live_page": "bikes/2019-rs-grey-revu-moto-ltd-basingstoke-202611248176887.html"
   },
@@ -3664,7 +3696,7 @@
    "slug": "2026-rs-silver-chesterfield-202609146015799",
    "title": "2026 RS - Silver",
    "location": "Chesterfield",
-   "price": "£9,749",
+   "price": "£9,295",
    "status": "live",
    "live_page": "bikes/2026-rs-silver-chesterfield-202609146015799.html"
   },
@@ -3712,7 +3744,7 @@
    "slug": "2026-rs-silver-triumph-world-chesterfield-202604021243488",
    "title": "2026 RS - Silver",
    "location": "Triumph World, Chesterfield",
-   "price": "£10,199",
+   "price": "£9,995",
    "status": "live",
    "live_page": "bikes/2026-rs-silver-triumph-world-chesterfield-202604021243488.html"
   },
