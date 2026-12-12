@@ -8,7 +8,7 @@
   "detail": "1,743 miles · £8,995"
  },
  "cover_img": "2023-rs-cosmic-yellow-ducati-bournemouth-wimborne-202611177991461-1",
- "bike_count": 488,
+ "bike_count": 493,
  "new_bikes": [
   {
    "slug": "2026-rs-silver-bulldog-triumph-wokingham-b3821b67-315",
@@ -19,10 +19,40 @@
    "slug": "2026-rx-silver-lind-triumph-west-london-byfleet-7201280f-6ec",
    "title": "2026 RX - Silver",
    "price": "£10,495"
+  },
+  {
+   "slug": "2024-rs-black-pure-triumph-wellingborough-wellingbor-a4688800-5ec",
+   "title": "2024 RS - Black",
+   "price": "£9,999"
+  },
+  {
+   "slug": "2025-rs-red-triumph-east-london-romford-0573f451-3e0",
+   "title": "2025 RS - Red",
+   "price": "£9,995"
+  },
+  {
+   "slug": "2025-rs-silver-ice-premier-bikes-didcot-ltd-abingdon-bbbdf216-938",
+   "title": "2025 RS - Silver Ice",
+   "price": "£9,995"
+  },
+  {
+   "slug": "2025-rs-red-lind-triumph-north-london-thomas-sawyer-97703d3b-502",
+   "title": "2025 RS - Red",
+   "price": "£9,790"
+  },
+  {
+   "slug": "2018-s-black-raceways-motorcycles-limited-fleetwood-fb22727b-347",
+   "title": "2018 S - Black",
+   "price": "£4,495"
   }
  ],
  "price_drops": [],
- "newly_sold": [],
+ "newly_sold": [
+  {
+   "slug": "2024-rs-silver-newtownards-county-down-1804519610",
+   "title": "2024 RS - Silver"
+  }
+ ],
  "bikes": [
   {
    "slug": "2017-r-black-ap-motorcycles-farnborough-202610056674152",
@@ -567,6 +597,14 @@
    "price": "£4,895",
    "status": "live",
    "live_page": "bikes/2018-s-black-private-seller-nottingham-202611047604567.html"
+  },
+  {
+   "slug": "2018-s-black-raceways-motorcycles-limited-fleetwood-fb22727b-347",
+   "title": "2018 S - Black",
+   "location": "Raceways Motorcycles Limited, Fleetwood",
+   "price": "£4,495",
+   "status": "live",
+   "live_page": "bikes/2018-s-black-raceways-motorcycles-limited-fleetwood-fb22727b-347.html"
   },
   {
    "slug": "2018-s-black-wigan-202611137897318",
@@ -2689,6 +2727,14 @@
    "live_page": "bikes/2024-rs-black-headcorn-kent-1800559258.html"
   },
   {
+   "slug": "2024-rs-black-pure-triumph-wellingborough-wellingbor-a4688800-5ec",
+   "title": "2024 RS - Black",
+   "location": "Pure Triumph Wellingborough, Wellingborough",
+   "price": "£9,999",
+   "status": "live",
+   "live_page": "bikes/2024-rs-black-pure-triumph-wellingborough-wellingbor-a4688800-5ec.html"
+  },
+  {
    "slug": "2024-rs-black-shipley-west-yorkshire-1801849040",
    "title": "2024 RS - Black",
    "location": "Shipley, West Yorkshire",
@@ -2892,8 +2938,8 @@
    "slug": "2024-rs-silver-newtownards-county-down-1804519610",
    "title": "2024 RS - Silver",
    "location": "Newtownards, County Down",
-   "price": "£8,395",
-   "status": "live",
+   "price": "SOLD",
+   "status": "sold",
    "live_page": "bikes/2024-rs-silver-newtownards-county-down-1804519610.html"
   },
   {
@@ -3225,6 +3271,14 @@
    "live_page": "bikes/2025-rs-cosmic-yellow-youles-manchester-triumph-202611288305622.html"
   },
   {
+   "slug": "2025-rs-red-lind-triumph-north-london-thomas-sawyer-97703d3b-502",
+   "title": "2025 RS - Red",
+   "location": "Lind Triumph North London, Thomas Sawyer Way",
+   "price": "£9,790",
+   "status": "live",
+   "live_page": "bikes/2025-rs-red-lind-triumph-north-london-thomas-sawyer-97703d3b-502.html"
+  },
+  {
    "slug": "2025-rs-red-lloyd-honda-carlisle-carlisle-202610096851205",
    "title": "2025 RS - Red",
    "location": "Lloyd Honda Carlisle, Carlisle",
@@ -3249,6 +3303,14 @@
    "live_page": "bikes/2025-rs-red-private-seller-preston-202610297426488.html"
   },
   {
+   "slug": "2025-rs-red-triumph-east-london-romford-0573f451-3e0",
+   "title": "2025 RS - Red",
+   "location": "Triumph East London, Romford",
+   "price": "£9,995",
+   "status": "live",
+   "live_page": "bikes/2025-rs-red-triumph-east-london-romford-0573f451-3e0.html"
+  },
+  {
    "slug": "2025-rs-silver-blade-triumph-cheltenham-gloucester-202605082223825",
    "title": "2025 RS - Silver",
    "location": "Blade Triumph Cheltenham, Gloucester",
@@ -3263,6 +3325,14 @@
    "price": "£8,989",
    "status": "live",
    "live_page": "bikes/2025-rs-silver-blade-triumph-cheltenham-gloucester-202606093132782.html"
+  },
+  {
+   "slug": "2025-rs-silver-ice-premier-bikes-didcot-ltd-abingdon-bbbdf216-938",
+   "title": "2025 RS - Silver Ice",
+   "location": "Premier Bikes (Didcot) Ltd, ABINGDON",
+   "price": "£9,995",
+   "status": "live",
+   "live_page": "bikes/2025-rs-silver-ice-premier-bikes-didcot-ltd-abingdon-bbbdf216-938.html"
   },
   {
    "slug": "2025-rs-silver-shirlaws-motorcycles-aberdeen-202609115950183",
