@@ -8,7 +8,7 @@
   "detail": "1,743 miles · £8,995"
  },
  "cover_img": "2023-rs-cosmic-yellow-ducati-bournemouth-wimborne-202611177991461-1",
- "bike_count": 493,
+ "bike_count": 498,
  "new_bikes": [
   {
    "slug": "2026-rs-silver-bulldog-triumph-wokingham-b3821b67-315",
@@ -44,9 +44,41 @@
    "slug": "2018-s-black-raceways-motorcycles-limited-fleetwood-fb22727b-347",
    "title": "2018 S - Black",
    "price": "£4,495"
+  },
+  {
+   "slug": "2017-rs-black-ca-motorcycles-scotland-ltd-clydebank-202612128680131",
+   "title": "2017 RS - Black",
+   "price": "£5,750"
+  },
+  {
+   "slug": "2024-rs-silver-webbs-of-lincoln-202612128681505",
+   "title": "2024 RS - Silver",
+   "price": "£7,199"
+  },
+  {
+   "slug": "2024-r-white-lings-motorcycles-harleston-202612128681472",
+   "title": "2024 R - White",
+   "price": "£7,795"
+  },
+  {
+   "slug": "2026-r-orange-private-seller-ibstock-202612128680643",
+   "title": "2026 R - Orange",
+   "price": "£8,150"
+  },
+  {
+   "slug": "2025-rs-red-blade-triumph-stratford-stratford-upon-a-202612128683491",
+   "title": "2025 RS - Red",
+   "price": "£8,999"
   }
  ],
- "price_drops": [],
+ "price_drops": [
+  {
+   "slug": "2018-r-white-motobox-uk-tunbridge-wells-202611278281519",
+   "title": "2018 R - White",
+   "old": 4150,
+   "new": 3995
+  }
+ ],
  "newly_sold": [
   {
    "slug": "2024-rs-silver-newtownards-county-down-1804519610",
@@ -109,6 +141,14 @@
    "price": "£4,195",
    "status": "live",
    "live_page": "bikes/2017-r-white-sheldon-motorcycles-birmingham-202611238142000.html"
+  },
+  {
+   "slug": "2017-rs-black-ca-motorcycles-scotland-ltd-clydebank-202612128680131",
+   "title": "2017 RS - Black",
+   "location": "CA Motorcycles (Scotland) Ltd, Clydebank",
+   "price": "£5,750",
+   "status": "live",
+   "live_page": "bikes/2017-rs-black-ca-motorcycles-scotland-ltd-clydebank-202612128680131.html"
   },
   {
    "slug": "2017-rs-black-hythe-hill-motorcycles-colchester-202610177075776",
@@ -442,7 +482,7 @@
    "slug": "2018-r-white-motobox-uk-tunbridge-wells-202611278281519",
    "title": "2018 R - White",
    "location": "Motobox UK, Tunbridge Wells",
-   "price": "£4,150",
+   "price": "£3,995",
    "status": "live",
    "live_page": "bikes/2018-r-white-motobox-uk-tunbridge-wells-202611278281519.html"
   },
@@ -2655,6 +2695,14 @@
    "live_page": "bikes/2024-r-white-davant-bikes-limited-torquay-202606093135345.html"
   },
   {
+   "slug": "2024-r-white-lings-motorcycles-harleston-202612128681472",
+   "title": "2024 R - White",
+   "location": "Lings Motorcycles Harleston",
+   "price": "£7,795",
+   "status": "live",
+   "live_page": "bikes/2024-r-white-lings-motorcycles-harleston-202612128681472.html"
+  },
+  {
    "slug": "2024-r-white-melton-mowbray-leicestershire-1801682036",
    "title": "2024 R - White",
    "location": "Melton Mowbray, Leicestershire",
@@ -2967,6 +3015,14 @@
    "live_page": "bikes/2024-rs-silver-vines-of-guildford-motorrad-202609186151621.html"
   },
   {
+   "slug": "2024-rs-silver-webbs-of-lincoln-202612128681505",
+   "title": "2024 RS - Silver",
+   "location": "Webbs Of Lincoln",
+   "price": "£7,199",
+   "status": "live",
+   "live_page": "bikes/2024-rs-silver-webbs-of-lincoln-202612128681505.html"
+  },
+  {
    "slug": "2024-rs-silver-york-py24ocl",
    "title": "2024 RS - Silver",
    "location": "York",
@@ -3271,6 +3327,14 @@
    "live_page": "bikes/2025-rs-cosmic-yellow-youles-manchester-triumph-202611288305622.html"
   },
   {
+   "slug": "2025-rs-red-blade-triumph-stratford-stratford-upon-a-202612128683491",
+   "title": "2025 RS - Red",
+   "location": "Blade Triumph Stratford, Stratford-upon-avon",
+   "price": "£8,999",
+   "status": "live",
+   "live_page": "bikes/2025-rs-red-blade-triumph-stratford-stratford-upon-a-202612128683491.html"
+  },
+  {
    "slug": "2025-rs-red-lind-triumph-north-london-thomas-sawyer-97703d3b-502",
    "title": "2025 RS - Red",
    "location": "Lind Triumph North London, Thomas Sawyer Way",
@@ -3437,6 +3501,14 @@
    "price": "£13,795",
    "status": "live",
    "live_page": "bikes/2026-moto2-edition-white-dave-death-motorcycles-iw-l-202608285515634.html"
+  },
+  {
+   "slug": "2026-r-orange-private-seller-ibstock-202612128680643",
+   "title": "2026 R - Orange",
+   "location": "Private seller, Ibstock",
+   "price": "£8,150",
+   "status": "live",
+   "live_page": "bikes/2026-r-orange-private-seller-ibstock-202612128680643.html"
   },
   {
    "slug": "2026-r-white-abingdon-oxfordshire-1804359176",
