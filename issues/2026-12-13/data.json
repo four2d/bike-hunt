@@ -10,7 +10,14 @@
  "cover_img": "2020-rs-ringwood-1",
  "bike_count": 498,
  "new_bikes": [],
- "price_drops": [],
+ "price_drops": [
+  {
+   "slug": "2023-r-silver-webbs-of-lincoln-ds23zde",
+   "title": "2023 R - Silver",
+   "old": 7299,
+   "new": 6999
+  }
+ ],
  "newly_sold": [],
  "bikes": [
   {
@@ -2009,7 +2016,7 @@
    "slug": "2023-r-silver-webbs-of-lincoln-ds23zde",
    "title": "2023 R - Silver",
    "location": "Webbs of Lincoln",
-   "price": "£7,299",
+   "price": "£6,999",
    "status": "live",
    "live_page": "bikes/2023-r-silver-webbs-of-lincoln-ds23zde.html"
   },
