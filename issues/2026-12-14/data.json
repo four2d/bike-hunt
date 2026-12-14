@@ -8,14 +8,31 @@
   "detail": "7,168 miles · £10,495 · was £10,999"
  },
  "cover_img": "2023-moto2-blade-triumph-stratford-1",
- "bike_count": 498,
- "new_bikes": [],
+ "bike_count": 500,
+ "new_bikes": [
+  {
+   "slug": "2026-rx-silver-triumph-west-london-west-byfleet-202612148720716",
+   "title": "2026 RX - Silver",
+   "price": "£9,595"
+  },
+  {
+   "slug": "2026-rs-grey-ocean-triumph-plymouth-202612148717305",
+   "title": "2026 RS - Grey",
+   "price": "£9,990"
+  }
+ ],
  "price_drops": [
   {
    "slug": "2023-rs-silver-ducati-worcester-202610086803085",
    "title": "2023 RS - Silver",
    "old": 7695,
    "new": 7495
+  },
+  {
+   "slug": "2017-r-black-corby-northamptonshire-1804447389",
+   "title": "2017 R - Black",
+   "old": 3495,
+   "new": 3195
   }
  ],
  "newly_sold": [],
@@ -32,7 +49,7 @@
    "slug": "2017-r-black-corby-northamptonshire-1804447389",
    "title": "2017 R - Black",
    "location": "Corby, Northamptonshire",
-   "price": "£3,495",
+   "price": "£3,195",
    "status": "live",
    "live_page": "bikes/2017-r-black-corby-northamptonshire-1804447389.html"
   },
@@ -3653,6 +3670,14 @@
    "live_page": "bikes/2026-rs-grey-lings-triumph-essex-dunmow-202609186165610.html"
   },
   {
+   "slug": "2026-rs-grey-ocean-triumph-plymouth-202612148717305",
+   "title": "2026 RS - Grey",
+   "location": "Ocean Triumph Plymouth",
+   "price": "£9,990",
+   "status": "live",
+   "live_page": "bikes/2026-rs-grey-ocean-triumph-plymouth-202612148717305.html"
+  },
+  {
    "slug": "2026-rs-grey-pure-triumph-woburn-milton-keynes-ky26fle",
    "title": "2026 RS - Grey",
    "location": "Pure Triumph Woburn, Milton Keynes",
@@ -3971,6 +3996,14 @@
    "price": "SOLD",
    "status": "sold",
    "live_page": "bikes/2026-rx-silver-triumph-east-london-romford-ey76vck.html"
+  },
+  {
+   "slug": "2026-rx-silver-triumph-west-london-west-byfleet-202612148720716",
+   "title": "2026 RX - Silver",
+   "location": "Triumph West London, West Byfleet",
+   "price": "£9,595",
+   "status": "live",
+   "live_page": "bikes/2026-rx-silver-triumph-west-london-west-byfleet-202612148720716.html"
   },
   {
    "slug": "2026-rx-silver-webbs-of-peterborough-9c767b20-8d2",
