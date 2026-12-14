@@ -10,7 +10,14 @@
  "cover_img": "2023-moto2-blade-triumph-stratford-1",
  "bike_count": 498,
  "new_bikes": [],
- "price_drops": [],
+ "price_drops": [
+  {
+   "slug": "2023-rs-silver-ducati-worcester-202610086803085",
+   "title": "2023 RS - Silver",
+   "old": 7695,
+   "new": 7495
+  }
+ ],
  "newly_sold": [],
  "bikes": [
   {
@@ -2353,7 +2360,7 @@
    "slug": "2023-rs-silver-ducati-worcester-202610086803085",
    "title": "2023 RS - Silver",
    "location": "Ducati Worcester",
-   "price": "£7,695",
+   "price": "£7,495",
    "status": "live",
    "live_page": "bikes/2023-rs-silver-ducati-worcester-202610086803085.html"
   },
