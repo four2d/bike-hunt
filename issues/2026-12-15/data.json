@@ -8,9 +8,21 @@
   "detail": "962 miles · £9,595"
  },
  "cover_img": "2026-rx-silver-triumph-west-london-west-byfleet-202612148720716-1",
- "bike_count": 500,
- "new_bikes": [],
+ "bike_count": 501,
+ "new_bikes": [
+  {
+   "slug": "2024-rs-red-triumph-west-yorkshire-shipley-202612158749093",
+   "title": "2024 RS - Red",
+   "price": "£8,895"
+  }
+ ],
  "price_drops": [
+  {
+   "slug": "2018-s-black-private-seller-ipswich-202611067679219",
+   "title": "2018 S - Black",
+   "old": 5495,
+   "new": 4795
+  },
   {
    "slug": "2025-rs-red-blade-triumph-stratford-stratford-upon-a-202612128683491",
    "title": "2025 RS - Red",
@@ -416,7 +428,7 @@
    "slug": "2018-r-white-motobox-uk-tunbridge-wells-202611278281519",
    "title": "2018 R - White",
    "location": "Motobox UK, Tunbridge Wells",
-   "price": "£3,995",
+   "price": "£4,150",
    "status": "live",
    "live_page": "bikes/2018-r-white-motobox-uk-tunbridge-wells-202611278281519.html"
   },
@@ -560,7 +572,7 @@
    "slug": "2018-s-black-private-seller-ipswich-202611067679219",
    "title": "2018 S - Black",
    "location": "Private seller, Ipswich",
-   "price": "£5,495",
+   "price": "£4,795",
    "status": "live",
    "live_page": "bikes/2018-s-black-private-seller-ipswich-202611067679219.html"
   },
@@ -680,7 +692,7 @@
    "slug": "2019-r-silver-ducati-cambridge-huntingdon-202608114985111",
    "title": "2019 R - Silver",
    "location": "Ducati Cambridge, Huntingdon",
-   "price": "£5,941",
+   "price": "£6,391",
    "status": "live",
    "live_page": "bikes/2019-r-silver-ducati-cambridge-huntingdon-202608114985111.html"
   },
@@ -2875,6 +2887,14 @@
    "price": "£9,495",
    "status": "live",
    "live_page": "bikes/2024-rs-red-triumph-london-202608135057040.html"
+  },
+  {
+   "slug": "2024-rs-red-triumph-west-yorkshire-shipley-202612158749093",
+   "title": "2024 RS - Red",
+   "location": "Triumph West Yorkshire, Shipley",
+   "price": "£8,895",
+   "status": "live",
+   "live_page": "bikes/2024-rs-red-triumph-west-yorkshire-shipley-202612158749093.html"
   },
   {
    "slug": "2024-rs-silver-blade-triumph-cheltenham-gloucester-202610177082150",
