@@ -10,7 +10,14 @@
  "cover_img": "2026-rx-silver-triumph-west-london-west-byfleet-202612148720716-1",
  "bike_count": 500,
  "new_bikes": [],
- "price_drops": [],
+ "price_drops": [
+  {
+   "slug": "2025-rs-red-blade-triumph-stratford-stratford-upon-a-202612128683491",
+   "title": "2025 RS - Red",
+   "old": 8999,
+   "new": 8995
+  }
+ ],
  "newly_sold": [],
  "bikes": [
   {
@@ -3257,7 +3264,7 @@
    "slug": "2025-rs-red-blade-triumph-stratford-stratford-upon-a-202612128683491",
    "title": "2025 RS - Red",
    "location": "Blade Triumph Stratford, Stratford-upon-avon",
-   "price": "£8,999",
+   "price": "£8,995",
    "status": "live",
    "live_page": "bikes/2025-rs-red-blade-triumph-stratford-stratford-upon-a-202612128683491.html"
   },
