@@ -8,11 +8,21 @@
   "detail": "1,656 miles · £7,995"
  },
  "cover_img": "2025-r-silver-edinburgh-sk25gyx-1",
- "bike_count": 502,
+ "bike_count": 504,
  "new_bikes": [
   {
    "slug": "2018-s-red-spenders-motorcycles-kibworth-202612168769225",
    "title": "2018 S - Red",
+   "price": "£4,499"
+  },
+  {
+   "slug": "2018-rs-black-fins-motorcycles-of-redhill-202612168778966",
+   "title": "2018 RS - Black",
+   "price": "£5,499"
+  },
+  {
+   "slug": "2017-s-red-fins-motorcycles-of-redhill-202612168780161",
+   "title": "2017 S - Red",
    "price": "£4,499"
   }
  ],
@@ -284,6 +294,14 @@
    "live_page": "bikes/2017-s-black-corby-northamptonshire-1805098901.html"
   },
   {
+   "slug": "2017-s-red-fins-motorcycles-of-redhill-202612168780161",
+   "title": "2017 S - Red",
+   "location": "Fins Motorcycles Of Redhill",
+   "price": "£4,499",
+   "status": "live",
+   "live_page": "bikes/2017-s-red-fins-motorcycles-of-redhill-202612168780161.html"
+  },
+  {
    "slug": "2017-s-red-jap-motorcycles-milton-keynes-202610247297973",
    "title": "2017 S - Red",
    "location": "Jap Motorcycles, Milton Keynes",
@@ -458,6 +476,14 @@
    "price": "£5,995",
    "status": "live",
    "live_page": "bikes/2018-rs-black-dmc-birmingham-202609045720236.html"
+  },
+  {
+   "slug": "2018-rs-black-fins-motorcycles-of-redhill-202612168778966",
+   "title": "2018 RS - Black",
+   "location": "Fins Motorcycles Of Redhill",
+   "price": "£5,499",
+   "status": "live",
+   "live_page": "bikes/2018-rs-black-fins-motorcycles-of-redhill-202612168778966.html"
   },
   {
    "slug": "2018-rs-black-fleetwood-lancashire-1802763980",
