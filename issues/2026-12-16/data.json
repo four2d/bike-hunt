@@ -8,8 +8,14 @@
   "detail": "1,656 miles · £7,995"
  },
  "cover_img": "2025-r-silver-edinburgh-sk25gyx-1",
- "bike_count": 501,
- "new_bikes": [],
+ "bike_count": 502,
+ "new_bikes": [
+  {
+   "slug": "2018-s-red-spenders-motorcycles-kibworth-202612168769225",
+   "title": "2018 S - Red",
+   "price": "£4,499"
+  }
+ ],
  "price_drops": [],
  "newly_sold": [],
  "bikes": [
@@ -596,6 +602,14 @@
    "price": "£3,750",
    "status": "live",
    "live_page": "bikes/2018-s-red-private-seller-southampton-202610247283690.html"
+  },
+  {
+   "slug": "2018-s-red-spenders-motorcycles-kibworth-202612168769225",
+   "title": "2018 S - Red",
+   "location": "Spenders Motorcycles, Kibworth",
+   "price": "£4,499",
+   "status": "live",
+   "live_page": "bikes/2018-s-red-spenders-motorcycles-kibworth-202612168769225.html"
   },
   {
    "slug": "2018-s-red-york-north-yorkshire-1803766401",
