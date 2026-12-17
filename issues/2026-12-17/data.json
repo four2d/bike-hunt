@@ -18,10 +18,22 @@
  ],
  "price_drops": [
   {
+   "slug": "2026-rx-silver-romford-ea26kco",
+   "title": "2026 RX - Silver",
+   "old": 10495,
+   "new": 10449
+  },
+  {
    "slug": "2021-r-black-big-moto-cheshire-macclesfield-sa21xym",
    "title": "2021 R - Black",
    "old": 6389,
    "new": 6189
+  },
+  {
+   "slug": "2019-rs-grey-penrith-motorcycles-202608125037494",
+   "title": "2019 RS - Grey",
+   "old": 6695,
+   "new": 6495
   }
  ],
  "newly_sold": [],
@@ -814,7 +826,7 @@
    "slug": "2019-rs-grey-penrith-motorcycles-202608125037494",
    "title": "2019 RS - Grey",
    "location": "Penrith Motorcycles",
-   "price": "£6,695",
+   "price": "£6,495",
    "status": "live",
    "live_page": "bikes/2019-rs-grey-penrith-motorcycles-202608125037494.html"
   },
@@ -3974,7 +3986,7 @@
    "slug": "2026-rx-silver-romford-ea26kco",
    "title": "2026 RX - Silver",
    "location": "Romford",
-   "price": "£10,495",
+   "price": "£10,449",
    "status": "live",
    "live_page": "bikes/2026-rx-silver-romford-ea26kco.html"
   },
