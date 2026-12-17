@@ -8,9 +8,22 @@
   "detail": "3,699 miles · £6,490 · was £6,990"
  },
  "cover_img": "2023-r-silver-cubo-moto-limited-huddersfield-df23gxz-1",
- "bike_count": 504,
- "new_bikes": [],
- "price_drops": [],
+ "bike_count": 505,
+ "new_bikes": [
+  {
+   "slug": "2026-rs-silver-cmc-motorcycles-south-wales-newport-13e353c7-52d",
+   "title": "2026 RS - Silver",
+   "price": "£10,299"
+  }
+ ],
+ "price_drops": [
+  {
+   "slug": "2021-r-black-big-moto-cheshire-macclesfield-sa21xym",
+   "title": "2021 R - Black",
+   "old": 6389,
+   "new": 6189
+  }
+ ],
  "newly_sold": [],
  "bikes": [
   {
@@ -1249,7 +1262,7 @@
    "slug": "2021-r-black-big-moto-cheshire-macclesfield-sa21xym",
    "title": "2021 R - Black",
    "location": "Big Moto Cheshire, Macclesfield",
-   "price": "£6,389",
+   "price": "£6,189",
    "status": "live",
    "live_page": "bikes/2021-r-black-big-moto-cheshire-macclesfield-sa21xym.html"
   },
@@ -3780,6 +3793,14 @@
    "price": "£9,295",
    "status": "live",
    "live_page": "bikes/2026-rs-silver-chesterfield-202609146015799.html"
+  },
+  {
+   "slug": "2026-rs-silver-cmc-motorcycles-south-wales-newport-13e353c7-52d",
+   "title": "2026 RS - Silver",
+   "location": "CMC Motorcycles South Wales, Newport",
+   "price": "£10,299",
+   "status": "live",
+   "live_page": "bikes/2026-rs-silver-cmc-motorcycles-south-wales-newport-13e353c7-52d.html"
   },
   {
    "slug": "2026-rs-silver-ice-lings-suffolk-triumph-ipswich-au76mww",
