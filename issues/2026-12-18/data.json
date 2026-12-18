@@ -8,9 +8,21 @@
   "detail": "1,743 miles · £8,995"
  },
  "cover_img": "2023-rs-cosmic-yellow-ducati-bournemouth-wimborne-202611177991461-1",
- "bike_count": 505,
- "new_bikes": [],
+ "bike_count": 506,
+ "new_bikes": [
+  {
+   "slug": "2018-rs-black-bransons-motorcycles-yeovil-202612188831347",
+   "title": "2018 RS - Black",
+   "price": "£6,395"
+  }
+ ],
  "price_drops": [
+  {
+   "slug": "2026-rx-silver-romford-ea26kco",
+   "title": "2026 RX - Silver",
+   "old": 10449,
+   "new": 10249
+  },
   {
    "slug": "2026-rx-silver-big-moto-west-midlands-dudley-ky26fmf",
    "title": "2026 RX - Silver",
@@ -457,6 +469,14 @@
    "price": "£6,599",
    "status": "live",
    "live_page": "bikes/2018-rs-black-bikers-nottingham-202605252688772.html"
+  },
+  {
+   "slug": "2018-rs-black-bransons-motorcycles-yeovil-202612188831347",
+   "title": "2018 RS - Black",
+   "location": "Bransons Motorcycles, Yeovil",
+   "price": "£6,395",
+   "status": "live",
+   "live_page": "bikes/2018-rs-black-bransons-motorcycles-yeovil-202612188831347.html"
   },
   {
    "slug": "2018-rs-black-circuit-78-motorcycles-newark-202606083106032",
@@ -2342,7 +2362,7 @@
    "slug": "2023-rs-red-private-seller-tewkesbury-202610297423235",
    "title": "2023 RS - Red",
    "location": "Private seller, Tewkesbury",
-   "price": "£7,499",
+   "price": "£8,280",
    "status": "live",
    "live_page": "bikes/2023-rs-red-private-seller-tewkesbury-202610297423235.html"
   },
@@ -3974,7 +3994,7 @@
    "slug": "2026-rx-silver-romford-ea26kco",
    "title": "2026 RX - Silver",
    "location": "Romford",
-   "price": "£10,449",
+   "price": "£10,249",
    "status": "live",
    "live_page": "bikes/2026-rx-silver-romford-ea26kco.html"
   },
