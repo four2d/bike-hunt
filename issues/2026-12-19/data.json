@@ -18,13 +18,24 @@
  ],
  "price_drops": [
   {
+   "slug": "2026-moto2-edition-grey-ashford-triumph-202610016572677",
+   "title": "2026 Moto2 Edition - Grey",
+   "old": 12995,
+   "new": 12700
+  },
+  {
    "slug": "2026-moto2-edition-white-dave-death-motorcycles-iw-l-202608285515634",
    "title": "2026 Moto2 Edition - White",
    "old": 13795,
    "new": 13495
   }
  ],
- "newly_sold": [],
+ "newly_sold": [
+  {
+   "slug": "2024-rs-silver-webbs-of-lincoln-202612128681505",
+   "title": "2024 RS - Silver"
+  }
+ ],
  "bikes": [
   {
    "slug": "2017-r-black-ap-motorcycles-farnborough-202610056674152",
@@ -3006,8 +3017,8 @@
    "slug": "2024-rs-silver-webbs-of-lincoln-202612128681505",
    "title": "2024 RS - Silver",
    "location": "Webbs Of Lincoln",
-   "price": "£7,199",
-   "status": "live",
+   "price": "SOLD",
+   "status": "sold",
    "live_page": "bikes/2024-rs-silver-webbs-of-lincoln-202612128681505.html"
   },
   {
@@ -3470,7 +3481,7 @@
    "slug": "2026-moto2-edition-grey-ashford-triumph-202610016572677",
    "title": "2026 Moto2 Edition - Grey",
    "location": "Ashford Triumph",
-   "price": "£12,995",
+   "price": "£12,700",
    "status": "live",
    "live_page": "bikes/2026-moto2-edition-grey-ashford-triumph-202610016572677.html"
   },
