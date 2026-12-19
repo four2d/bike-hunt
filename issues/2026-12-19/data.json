@@ -16,7 +16,14 @@
    "price": "£6,450"
   }
  ],
- "price_drops": [],
+ "price_drops": [
+  {
+   "slug": "2026-moto2-edition-white-dave-death-motorcycles-iw-l-202608285515634",
+   "title": "2026 Moto2 Edition - White",
+   "old": 13795,
+   "new": 13495
+  }
+ ],
  "newly_sold": [],
  "bikes": [
   {
@@ -3479,7 +3486,7 @@
    "slug": "2026-moto2-edition-white-dave-death-motorcycles-iw-l-202608285515634",
    "title": "2026 Moto2 Edition - White",
    "location": "DAVE DEATH MOTORCYCLES (IW) LIMITED, Newport",
-   "price": "£13,795",
+   "price": "£13,495",
    "status": "live",
    "live_page": "bikes/2026-moto2-edition-white-dave-death-motorcycles-iw-l-202608285515634.html"
   },
