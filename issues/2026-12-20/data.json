@@ -10,7 +10,14 @@
  "cover_img": "2023-moto2-blade-triumph-stratford-1",
  "bike_count": 507,
  "new_bikes": [],
- "price_drops": [],
+ "price_drops": [
+  {
+   "slug": "2023-rs-red-chorley-motorcycles-202612078549962",
+   "title": "2023 RS - Red",
+   "old": 7299,
+   "new": 7250
+  }
+ ],
  "newly_sold": [
   {
    "slug": "2027-rs-grey-laguna-triumph-maidstone-aylesford-1805578840",
@@ -2278,7 +2285,7 @@
    "slug": "2023-rs-red-chorley-motorcycles-202612078549962",
    "title": "2023 RS - Red",
    "location": "Chorley Motorcycles",
-   "price": "£7,299",
+   "price": "£7,250",
    "status": "live",
    "live_page": "bikes/2023-rs-red-chorley-motorcycles-202612078549962.html"
   },
