@@ -10,7 +10,20 @@
  "cover_img": "2026-rx-silver-big-moto-west-midlands-dudley-ky26fmf-1",
  "bike_count": 507,
  "new_bikes": [],
- "price_drops": [],
+ "price_drops": [
+  {
+   "slug": "2023-moto2-edition-wimborne",
+   "title": "2023 Moto2 Edition",
+   "old": 12495,
+   "new": 11795
+  },
+  {
+   "slug": "2024-rs-silver-vines-of-guildford-motorrad-202609186151621",
+   "title": "2024 RS - Silver",
+   "old": 7290,
+   "new": 6999
+  }
+ ],
  "newly_sold": [],
  "bikes": [
   {
@@ -1785,7 +1798,7 @@
    "slug": "2023-moto2-edition-wimborne",
    "title": "2023 Moto2 Edition",
    "location": "Wimborne",
-   "price": "£12,495",
+   "price": "£11,795",
    "status": "live",
    "live_page": "bikes/2023-moto2-edition-wimborne.html"
   },
@@ -2985,7 +2998,7 @@
    "slug": "2024-rs-silver-vines-of-guildford-motorrad-202609186151621",
    "title": "2024 RS - Silver",
    "location": "Vines of Guildford Motorrad",
-   "price": "£7,290",
+   "price": "£6,999",
    "status": "live",
    "live_page": "bikes/2024-rs-silver-vines-of-guildford-motorrad-202609186151621.html"
   },
