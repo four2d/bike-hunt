@@ -8,8 +8,14 @@
   "detail": "728 miles · £10,189 · was £10,389"
  },
  "cover_img": "2026-rx-silver-big-moto-west-midlands-dudley-ky26fmf-1",
- "bike_count": 507,
- "new_bikes": [],
+ "bike_count": 508,
+ "new_bikes": [
+  {
+   "slug": "2017-rs-silver-private-seller-chessington-202612218889479",
+   "title": "2017 RS - Silver",
+   "price": "£4,000"
+  }
+ ],
  "price_drops": [
   {
    "slug": "2023-moto2-edition-wimborne",
@@ -22,6 +28,12 @@
    "title": "2024 RS - Silver",
    "old": 7290,
    "new": 6999
+  },
+  {
+   "slug": "2023-rs-red-private-seller-tewkesbury-202610297423235",
+   "title": "2023 RS - Red",
+   "old": 8280,
+   "new": 7988
   }
  ],
  "newly_sold": [],
@@ -241,6 +253,14 @@
    "price": "SOLD",
    "status": "sold",
    "live_page": "bikes/2017-rs-silver-private-seller-bournemouth-202610106866070.html"
+  },
+  {
+   "slug": "2017-rs-silver-private-seller-chessington-202612218889479",
+   "title": "2017 RS - Silver",
+   "location": "Private seller, Chessington",
+   "price": "£4,000",
+   "status": "live",
+   "live_page": "bikes/2017-rs-silver-private-seller-chessington-202612218889479.html"
   },
   {
    "slug": "2017-rs-silver-private-seller-gloucester-202610046663394",
@@ -2358,7 +2378,7 @@
    "slug": "2023-rs-red-private-seller-tewkesbury-202610297423235",
    "title": "2023 RS - Red",
    "location": "Private seller, Tewkesbury",
-   "price": "£8,280",
+   "price": "£7,988",
    "status": "live",
    "live_page": "bikes/2023-rs-red-private-seller-tewkesbury-202610297423235.html"
   },
