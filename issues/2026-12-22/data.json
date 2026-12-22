@@ -3,17 +3,22 @@
  "issue": 59,
  "source": "build",
  "top_pick": {
-  "slug": "2025-r-silver-edinburgh-sk25gyx",
-  "name": "2025 765 R, Edinburgh",
-  "detail": "1,656 miles · £7,995"
+  "slug": "2026-rs-silver-triumph-west-london-west-byfleet-202612228916239",
+  "name": "2026 765 RS, West Byfleet",
+  "detail": "6 miles · £8,995"
  },
- "cover_img": "2025-r-silver-edinburgh-sk25gyx-1",
- "bike_count": 509,
+ "cover_img": "2026-rs-silver-triumph-west-london-west-byfleet-202612228916239-1",
+ "bike_count": 510,
  "new_bikes": [
   {
    "slug": "2018-r-black-brickyard-motorcycles-swindon-202612218892526",
    "title": "2018 R - Black",
    "price": "£4,199"
+  },
+  {
+   "slug": "2026-rs-silver-triumph-west-london-west-byfleet-202612228916239",
+   "title": "2026 RS - Silver",
+   "price": "£8,995"
   }
  ],
  "price_drops": [],
@@ -3195,7 +3200,7 @@
   {
    "slug": "2025-r-silver-edinburgh-sk25gyx",
    "title": "2025 R - Silver",
-   "location": "Edinburgh Triumph",
+   "location": "Edinburgh",
    "price": "£7,995",
    "status": "live",
    "live_page": "bikes/2025-r-silver-edinburgh-sk25gyx.html"
@@ -3871,6 +3876,14 @@
    "price": "SOLD",
    "status": "sold",
    "live_page": "bikes/2026-rs-silver-triumph-west-london-west-byfleet-202610157014352.html"
+  },
+  {
+   "slug": "2026-rs-silver-triumph-west-london-west-byfleet-202612228916239",
+   "title": "2026 RS - Silver",
+   "location": "Triumph West London, West Byfleet",
+   "price": "£8,995",
+   "status": "live",
+   "live_page": "bikes/2026-rs-silver-triumph-west-london-west-byfleet-202612228916239.html"
   },
   {
    "slug": "2026-rs-silver-triumph-world-chesterfield-202604021243488",
