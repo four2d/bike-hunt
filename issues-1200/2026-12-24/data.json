@@ -9,10 +9,40 @@
  },
  "cover_img": "y1200-at-202611037578429-1",
  "cover_category": "yellow",
- "bike_count": 145,
- "new_bikes": [],
+ "bike_count": 147,
+ "new_bikes": [
+  {
+   "slug": "2022-rs-silver-motorbikes-4-all-newent-202609226276624",
+   "title": "2022 RS Silver",
+   "price": "£9,290"
+  },
+  {
+   "slug": "2022-rs-black-robinsons-foundry-canterbury-202612248954078",
+   "title": "2022 RS Black",
+   "price": "£9,295"
+  },
+  {
+   "slug": "2022-rr-white-robinsons-foundry-canterbury-202612248954065",
+   "title": "2022 RR White",
+   "price": "£8,995"
+  },
+  {
+   "slug": "2024-rs-black-triumph-west-yorkshire-shipley-202612238938066",
+   "title": "2024 RS Black",
+   "price": "£10,795"
+  }
+ ],
  "price_drops": [],
- "newly_sold": [],
+ "newly_sold": [
+  {
+   "slug": "2026-rs-colour-not-listed-sutton-motorcycles-limited-tamwort-202612198847587",
+   "title": "2026 RS Colour not listed"
+  },
+  {
+   "slug": "2025-rs-grey-lings-triumph-essex-great-dunmow-985d9d1f",
+   "title": "2025 RS Grey"
+  }
+ ],
  "bikes": [
   {
    "slug": "2021-rr-red-grey-harley-davidson-manchester-uk-manchester-202610066733444",
@@ -220,6 +250,11 @@
    "price": "£9,695"
   },
   {
+   "slug": "2022-rr-white-robinsons-foundry-canterbury-202612248954065",
+   "title": "2022 RR White",
+   "price": "£8,995"
+  },
+  {
    "slug": "2022-rs-black-bigmoto-west-midlands-dudley-202611177985741",
    "title": "2022 RS Black",
    "price": "£9,789"
@@ -238,6 +273,11 @@
    "slug": "2022-rs-black-motorcycle-centre-orrell-wigan-202611258205947",
    "title": "2022 RS Black",
    "price": "£8,995"
+  },
+  {
+   "slug": "2022-rs-black-robinsons-foundry-canterbury-202612248954078",
+   "title": "2022 RS Black",
+   "price": "£9,295"
   },
   {
    "slug": "2022-rs-black-youles-manchester-triumph-manchester-202607023820970",
@@ -278,6 +318,11 @@
    "slug": "2022-rs-silver-crescent-motorcycles-verwood-verwood-202611308357626",
    "title": "2022 RS Silver",
    "price": "£8,190"
+  },
+  {
+   "slug": "2022-rs-silver-motorbikes-4-all-newent-202609226276624",
+   "title": "2022 RS Silver",
+   "price": "£9,290"
   },
   {
    "slug": "2022-rs-silver-private-seller-lowestoft-202611278270137",
@@ -535,6 +580,11 @@
    "price": "£11,995"
   },
   {
+   "slug": "2024-rs-black-triumph-west-yorkshire-shipley-202612238938066",
+   "title": "2024 RS Black",
+   "price": "£10,795"
+  },
+  {
    "slug": "2024-rs-red-apex-motorcycles-limited-york-202607284589812",
    "title": "2024 RS Red",
    "price": "£10,495"
@@ -587,7 +637,7 @@
   {
    "slug": "2025-rs-grey-lings-triumph-essex-great-dunmow-985d9d1f",
    "title": "2025 RS Grey",
-   "price": "£14,299"
+   "price": "SOLD"
   },
   {
    "slug": "2025-rs-grey-racing-yellow-webbs-of-peterborough-peterboroug-202610096849335",
@@ -702,7 +752,7 @@
   {
    "slug": "2026-rs-colour-not-listed-sutton-motorcycles-limited-tamwort-202612198847587",
    "title": "2026 RS Colour not listed",
-   "price": "£13,995"
+   "price": "SOLD"
   },
   {
    "slug": "2026-rs-granite-triumph-performance-yellow-j-s-gedge-st-leon-318871",
