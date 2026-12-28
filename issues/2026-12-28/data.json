@@ -8,8 +8,14 @@
   "detail": "361 miles · £10,249"
  },
  "cover_img": "2026-rx-silver-romford-ea26kco-1",
- "bike_count": 513,
- "new_bikes": [],
+ "bike_count": 514,
+ "new_bikes": [
+  {
+   "slug": "2022-rs-black-private-seller-stockton-on-tees-202612289001333",
+   "title": "2022 RS - Black",
+   "price": "£7,300"
+  }
+ ],
  "price_drops": [
   {
    "slug": "2026-rs-black-lings-triumph-essex-great-dunmow-ea26jho",
@@ -1655,6 +1661,14 @@
    "price": "£6,500",
    "status": "live",
    "live_page": "bikes/2022-rs-black-private-seller-banbury-202609125985116.html"
+  },
+  {
+   "slug": "2022-rs-black-private-seller-stockton-on-tees-202612289001333",
+   "title": "2022 RS - Black",
+   "location": "Private seller, Stockton-on-tees",
+   "price": "£7,300",
+   "status": "live",
+   "live_page": "bikes/2022-rs-black-private-seller-stockton-on-tees-202612289001333.html"
   },
   {
    "slug": "2022-rs-black-sudbury-suffolk-1802235533",
