@@ -8,16 +8,38 @@
   "detail": "1,656 miles · £7,995"
  },
  "cover_img": "2025-r-silver-edinburgh-sk25gyx-1",
- "bike_count": 515,
+ "bike_count": 516,
  "new_bikes": [
   {
    "slug": "2018-rs-silver-private-seller-hornchurch-202612289007344",
    "title": "2018 RS - Silver",
    "price": "£4,200"
+  },
+  {
+   "slug": "2019-rs-black-superbike-specialists-ltd-halifax-202612198850557",
+   "title": "2019 RS - Black",
+   "price": "£5,790"
   }
  ],
- "price_drops": [],
+ "price_drops": [
+  {
+   "slug": "2025-rs-silver-blade-triumph-cheltenham-gloucester-202605082223825",
+   "title": "2025 RS - Silver",
+   "old": 8895,
+   "new": 8795
+  },
+  {
+   "slug": "2021-rs-silver-darren-soothill-motorcycles-poulton-l-202612088568216",
+   "title": "2021 RS - Silver",
+   "old": 7195,
+   "new": 6999
+  }
+ ],
  "newly_sold": [
+  {
+   "slug": "2024-rs-black-shipley-west-yorkshire-1801849040",
+   "title": "2024 RS - Black"
+  },
   {
    "slug": "2025-r-silver-ice-triumph-approved-exeter-338053",
    "title": "2025 R - Silver Ice"
@@ -777,6 +799,14 @@
    "live_page": "bikes/2019-rs-black-private-seller-leeds-202611087723798.html"
   },
   {
+   "slug": "2019-rs-black-superbike-specialists-ltd-halifax-202612198850557",
+   "title": "2019 RS - Black",
+   "location": "Superbike Specialists Ltd, Halifax",
+   "price": "£5,790",
+   "status": "live",
+   "live_page": "bikes/2019-rs-black-superbike-specialists-ltd-halifax-202612198850557.html"
+  },
+  {
    "slug": "2019-rs-black-swansea-1803569993",
    "title": "2019 RS - Black",
    "location": "Swansea",
@@ -1468,7 +1498,7 @@
    "slug": "2021-rs-silver-darren-soothill-motorcycles-poulton-l-202612088568216",
    "title": "2021 RS - Silver",
    "location": "Darren Soothill Motorcycles, Poulton-le-fylde",
-   "price": "£7,195",
+   "price": "£6,999",
    "status": "live",
    "live_page": "bikes/2021-rs-silver-darren-soothill-motorcycles-poulton-l-202612088568216.html"
   },
@@ -2812,8 +2842,8 @@
    "slug": "2024-rs-black-shipley-west-yorkshire-1801849040",
    "title": "2024 RS - Black",
    "location": "Shipley, West Yorkshire",
-   "price": "£8,995",
-   "status": "live",
+   "price": "SOLD",
+   "status": "sold",
    "live_page": "bikes/2024-rs-black-shipley-west-yorkshire-1801849040.html"
   },
   {
@@ -3412,7 +3442,7 @@
    "slug": "2025-rs-silver-blade-triumph-cheltenham-gloucester-202605082223825",
    "title": "2025 RS - Silver",
    "location": "Blade Triumph Cheltenham, Gloucester",
-   "price": "£8,895",
+   "price": "£8,795",
    "status": "live",
    "live_page": "bikes/2025-rs-silver-blade-triumph-cheltenham-gloucester-202605082223825.html"
   },
