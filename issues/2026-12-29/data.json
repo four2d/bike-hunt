@@ -3,11 +3,11 @@
  "issue": 65,
  "source": "build",
  "top_pick": {
-  "slug": "2026-rx-silver-romford-ea26kco",
-  "name": "2026 765 RX, Romford",
-  "detail": "361 miles · £10,249"
+  "slug": "2025-r-silver-edinburgh-sk25gyx",
+  "name": "2025 765 R, Edinburgh",
+  "detail": "1,656 miles · £7,995"
  },
- "cover_img": "2026-rx-silver-romford-ea26kco-1",
+ "cover_img": "2025-r-silver-edinburgh-sk25gyx-1",
  "bike_count": 515,
  "new_bikes": [
   {
@@ -3227,7 +3227,7 @@
   {
    "slug": "2025-r-silver-edinburgh-sk25gyx",
    "title": "2025 R - Silver",
-   "location": "Edinburgh",
+   "location": "Triumph Approved, Edinburgh",
    "price": "£7,995",
    "status": "live",
    "live_page": "bikes/2025-r-silver-edinburgh-sk25gyx.html"
@@ -4051,7 +4051,7 @@
   {
    "slug": "2026-rx-silver-romford-ea26kco",
    "title": "2026 RX - Silver",
-   "location": "Triumph Approved, Romford",
+   "location": "Romford",
    "price": "£10,249",
    "status": "live",
    "live_page": "bikes/2026-rx-silver-romford-ea26kco.html"
