@@ -3,11 +3,11 @@
  "issue": 66,
  "source": "build",
  "top_pick": {
-  "slug": "2025-r-silver-edinburgh-sk25gyx",
-  "name": "2025 765 R, Edinburgh",
-  "detail": "1,656 miles · £7,995"
+  "slug": "2023-r-silver-cubo-moto-limited-huddersfield-df23gxz",
+  "name": "2023 765 R, Huddersfield",
+  "detail": "3,699 miles · £6,490 · was £6,990"
  },
- "cover_img": "2025-r-silver-edinburgh-sk25gyx-1",
+ "cover_img": "2023-r-silver-cubo-moto-limited-huddersfield-df23gxz-1",
  "bike_count": 516,
  "new_bikes": [],
  "price_drops": [],
@@ -3224,7 +3224,7 @@
   {
    "slug": "2025-r-silver-edinburgh-sk25gyx",
    "title": "2025 R - Silver",
-   "location": "Triumph Approved, Edinburgh",
+   "location": "Edinburgh",
    "price": "£7,995",
    "status": "live",
    "live_page": "bikes/2025-r-silver-edinburgh-sk25gyx.html"
