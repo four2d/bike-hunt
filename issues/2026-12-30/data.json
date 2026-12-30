@@ -10,7 +10,14 @@
  "cover_img": "2023-r-silver-cubo-moto-limited-huddersfield-df23gxz-1",
  "bike_count": 516,
  "new_bikes": [],
- "price_drops": [],
+ "price_drops": [
+  {
+   "slug": "2024-rs-yellow-trident-motors-bushey-202605312846950",
+   "title": "2024 RS - Yellow",
+   "old": 9295,
+   "new": 8995
+  }
+ ],
  "newly_sold": [],
  "bikes": [
   {
@@ -3153,7 +3160,7 @@
    "slug": "2024-rs-yellow-trident-motors-bushey-202605312846950",
    "title": "2024 RS - Yellow",
    "location": "Trident Motors, Bushey",
-   "price": "£9,295",
+   "price": "£8,995",
    "status": "live",
    "live_page": "bikes/2024-rs-yellow-trident-motors-bushey-202605312846950.html"
   },
