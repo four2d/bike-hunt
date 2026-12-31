@@ -10,7 +10,20 @@
  "cover_img": "2024-rs-yellow-trident-motors-bushey-202605312846950-1",
  "bike_count": 516,
  "new_bikes": [],
- "price_drops": [],
+ "price_drops": [
+  {
+   "slug": "2017-r-black-corby-northamptonshire-1804447389",
+   "title": "2017 R - Black",
+   "old": 3195,
+   "new": 3095
+  },
+  {
+   "slug": "2017-s-black-corby-northamptonshire-1805098901",
+   "title": "2017 S - Black",
+   "old": 3595,
+   "new": 3395
+  }
+ ],
  "newly_sold": [],
  "bikes": [
   {
@@ -25,7 +38,7 @@
    "slug": "2017-r-black-corby-northamptonshire-1804447389",
    "title": "2017 R - Black",
    "location": "Corby, Northamptonshire",
-   "price": "£3,195",
+   "price": "£3,095",
    "status": "live",
    "live_page": "bikes/2017-r-black-corby-northamptonshire-1804447389.html"
   },
@@ -281,7 +294,7 @@
    "slug": "2017-s-black-corby-northamptonshire-1805098901",
    "title": "2017 S - Black",
    "location": "Corby, Northamptonshire",
-   "price": "£3,595",
+   "price": "£3,395",
    "status": "live",
    "live_page": "bikes/2017-s-black-corby-northamptonshire-1805098901.html"
   },
