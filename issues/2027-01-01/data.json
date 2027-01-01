@@ -8,8 +8,14 @@
   "detail": "8,700 miles · £6,488"
  },
  "cover_img": "2020-rs-ringwood-1",
- "bike_count": 516,
- "new_bikes": [],
+ "bike_count": 517,
+ "new_bikes": [
+  {
+   "slug": "2025-rs-yellow-private-seller-newtownards-202701019072728",
+   "title": "2025 RS - Yellow",
+   "price": "£8,700"
+  }
+ ],
  "price_drops": [],
  "newly_sold": [],
  "bikes": [
@@ -3460,6 +3466,14 @@
    "price": "£9,450",
    "status": "live",
    "live_page": "bikes/2025-rs-yellow-private-seller-kettering-202610036634639.html"
+  },
+  {
+   "slug": "2025-rs-yellow-private-seller-newtownards-202701019072728",
+   "title": "2025 RS - Yellow",
+   "location": "Private seller, Newtownards",
+   "price": "£8,700",
+   "status": "live",
+   "live_page": "bikes/2025-rs-yellow-private-seller-newtownards-202701019072728.html"
   },
   {
    "slug": "2025-rs-yellow-webbs-of-lincoln-202610146994185",
