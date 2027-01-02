@@ -3,11 +3,11 @@
  "issue": 69,
  "source": "build",
  "top_pick": {
-  "slug": "2020-rs-ringwood",
-  "name": "2020 765 RS, Ringwood",
-  "detail": "8,700 miles · £6,488"
+  "slug": "2023-moto2-blade-triumph-stratford",
+  "name": "2023 765 Moto2 Edition, Stratford",
+  "detail": "7,168 miles · £10,495"
  },
- "cover_img": "2020-rs-ringwood-1",
+ "cover_img": "2023-moto2-blade-triumph-stratford-1",
  "bike_count": 517,
  "new_bikes": [],
  "price_drops": [],
@@ -1144,7 +1144,7 @@
   {
    "slug": "2020-rs-ringwood",
    "title": "2020 RS",
-   "location": "Unique Wheels, near Ringwood",
+   "location": "Ringwood",
    "price": "£6,488",
    "status": "live",
    "live_page": "bikes/2020-rs-ringwood.html"
